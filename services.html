@@ -1,0 +1,325 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Our Services - HireGuard</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Montserrat:wght@400;500;600;700;800;900&family=Poppins:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+    <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+    <div id="preloader" aria-hidden="true"><div class="loader-ring"></div><p class="loader-text">HireGuard</p></div>
+
+    <header class="top-header" aria-label="Top header bar">
+        <div class="container top-header-inner">
+            <div class="top-header-left">
+                <span><i class="fas fa-phone-alt"></i> <a href="tel:+254700123456">+254 700 123 456</a></span>
+                <span><i class="fas fa-envelope"></i> <a href="mailto:info@hireguard.com">info@hireguard.com</a></span>
+                <span class="emergency-badge"><i class="fas fa-shield-alt"></i> Emergency: <a href="tel:+254999">999</a></span>
+            </div>
+            <div class="top-header-right">
+                <div class="auth-dropdown">
+                    <button class="auth-dropdown-btn"><i class="fas fa-user-circle"></i> Account <i class="fas fa-chevron-down"></i></button>
+                    <div class="auth-dropdown-content">
+                        <a href="login.html"><i class="fas fa-sign-in-alt"></i> Login</a>
+                        <a href="register.html"><i class="fas fa-user-plus"></i> Register</a>
+                        <a href="book-now.html" class="book-now-link"><i class="fas fa-calendar-check"></i> Book Now</a>
+                    </div>
+                </div>
+                <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+                <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                <a href="#" aria-label="X"><i class="fab fa-x-twitter"></i></a>
+                <a href="#" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+                <a href="#" aria-label="YouTube"><i class="fab fa-youtube"></i></a>
+                <a href="#" aria-label="TikTok"><i class="fab fa-tiktok"></i></a>
+                <a href="#" aria-label="Threads"><i class="fab fa-threads"></i></a>
+            </div>
+        </div>
+    </header>
+
+    <nav class="navbar" aria-label="Main navigation">
+        <div class="container navbar-inner">
+            <div class="navbar-logo">
+                <a href="index.html">
+                    <div class="logo-circle"><img src="images/hireguard.png" alt="HireGuard Logo" /></div>
+                    <span class="logo-text">Hire<span class="logo-highlight">Guard</span></span>
+                </a>
+            </div>
+            <ul class="nav-links" id="navLinks" role="menubar">
+                <li role="none"><a href="index.html" role="menuitem">Home</a></li>
+                <li role="none"><a href="about.html" role="menuitem">About Us</a></li>
+                <li role="none"><a href="services.html" role="menuitem" class="active">Services</a></li>
+                <li role="none"><a href="hire-bodyguards.html" role="menuitem">Hire Bodyguards</a></li>
+                <li role="none"><a href="hire-bodybuilders.html" role="menuitem">Hire Bodybuilders</a></li>
+                <li role="none"><a href="pricing.html" role="menuitem">Pricing</a></li>
+                <li role="none"><a href="events-security.html" role="menuitem">Events Security</a></li>
+                <li role="none"><a href="corporate-security.html" role="menuitem">Corporate Security</a></li>
+                <li role="none"><a href="gallery.html" role="menuitem">Gallery</a></li>
+                <li role="none"><a href="news.html" role="menuitem">News</a></li>
+                <li role="none"><a href="faqs.html" role="menuitem">FAQs</a></li>
+                <li role="none"><a href="contact.html" role="menuitem">Contact</a></li>
+                <li role="none"><a href="client-dashboard.html" role="menuitem">Dashboard</a></li>
+            </ul>
+            <button class="hamburger" id="hamburger" aria-label="Toggle navigation menu" aria-expanded="false">
+                <span class="hamburger-line"></span>
+                <span class="hamburger-line"></span>
+                <span class="hamburger-line"></span>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Mobile Drawer -->
+    <div class="mobile-drawer-overlay" id="mobileDrawerOverlay" aria-hidden="true"></div>
+    <div class="mobile-drawer" id="mobileDrawer" role="dialog" aria-label="Mobile navigation">
+        <div class="mobile-drawer-header">
+            <div class="navbar-logo"><a href="index.html"><div class="logo-circle"><img src="images/hireguard.png" alt="HireGuard Logo" /></div><span class="logo-text">Hire<span class="logo-highlight">Guard</span></span></a></div>
+            <button class="mobile-drawer-close" id="mobileDrawerClose" aria-label="Close navigation"><i class="fas fa-times"></i></button>
+        </div>
+        <ul class="mobile-drawer-links" role="menubar">
+            <li role="none"><a href="index.html" role="menuitem">Home</a></li>
+            <li role="none"><a href="about.html" role="menuitem">About Us</a></li>
+            <li role="none"><a href="services.html" role="menuitem" class="active">Services</a></li>
+            <li role="none"><a href="hire-bodyguards.html" role="menuitem">Hire Bodyguards</a></li>
+            <li role="none"><a href="hire-bodybuilders.html" role="menuitem">Hire Bodybuilders</a></li>
+            <li role="none"><a href="pricing.html" role="menuitem">Pricing</a></li>
+            <li role="none"><a href="events-security.html" role="menuitem">Events Security</a></li>
+            <li role="none"><a href="corporate-security.html" role="menuitem">Corporate Security</a></li>
+            <li role="none"><a href="gallery.html" role="menuitem">Gallery</a></li>
+            <li role="none"><a href="news.html" role="menuitem">News</a></li>
+            <li role="none"><a href="faqs.html" role="menuitem">FAQs</a></li>
+            <li role="none"><a href="contact.html" role="menuitem">Contact</a></li>
+            <li role="none"><a href="client-dashboard.html" role="menuitem">Dashboard</a></li>
+            <li role="none" class="mobile-cta-group">
+                <a href="login.html" class="nav-btn nav-login"><i class="fas fa-sign-in-alt"></i> Login</a>
+                <a href="register.html" class="nav-btn nav-register"><i class="fas fa-user-plus"></i> Register</a>
+                <a href="book-now.html" class="nav-btn nav-book"><i class="fas fa-calendar-check"></i> Book Now</a>
+            </li>
+        </ul>
+        <div class="mobile-drawer-footer">
+            <p><i class="fas fa-phone-alt"></i> <a href="tel:+254700123456">+254 700 123 456</a></p>
+            <p><i class="fas fa-envelope"></i> <a href="mailto:info@hireguard.com">info@hireguard.com</a></p>
+            <div class="mobile-socials">
+                <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+                <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                <a href="#" aria-label="X"><i class="fab fa-x-twitter"></i></a>
+                <a href="#" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+            </div>
+        </div>
+    </div>
+
+    <main>
+        <section class="page-hero" style="background: linear-gradient(135deg, var(--primary), #1a3a6b); padding: 140px 0 80px; text-align: center; color: var(--white);">
+            <div class="container">
+                <h1>Our <span class="highlight">Services</span></h1>
+                <p style="max-width: 700px; margin: 20px auto 0; font-size: 1.2rem; opacity: 0.9;">Comprehensive security and fitness solutions tailored to your needs.</p>
+            </div>
+        </section>
+
+        <section style="padding: 80px 0;">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-tag">What We Offer</span>
+                    <h2>Complete <span class="highlight">Security</span> &amp; Fitness Solutions</h2>
+                    <p class="section-desc">From personal protection to corporate security and fitness coaching, we deliver excellence across all our services.</p>
+                </div>
+
+                <div class="services-grid" style="grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 30px;">
+                    <div class="service-card glass-card">
+                        <div class="service-icon"><i class="fas fa-user-tie"></i></div>
+                        <h3>Executive Protection</h3>
+                        <p>Close protection, secure transport, and threat assessment for VIPs, celebrities, and high-net-worth individuals.</p>
+                        <ul style="text-align: left; margin: 12px 0; color: var(--gray-600); font-size: 0.9rem;">
+                            <li>✓ 24/7 Close Protection</li>
+                            <li>✓ Secure Transportation</li>
+                            <li>✓ Threat Assessment</li>
+                        </ul>
+                        <a href="book-now.html" class="service-link">Book Now <i class="fas fa-arrow-right"></i></a>
+                    </div>
+
+                    <div class="service-card glass-card">
+                        <div class="service-icon"><i class="fas fa-calendar-day"></i></div>
+                        <h3>Event Security</h3>
+                        <p>Weddings, concerts, conferences, and sporting events — comprehensive crowd management and access control.</p>
+                        <ul style="text-align: left; margin: 12px 0; color: var(--gray-600); font-size: 0.9rem;">
+                            <li>✓ Crowd Management</li>
+                            <li>✓ Access Control</li>
+                            <li>✓ Emergency Response</li>
+                        </ul>
+                        <a href="events-security.html" class="service-link">Learn More <i class="fas fa-arrow-right"></i></a>
+                    </div>
+
+                    <div class="service-card glass-card">
+                        <div class="service-icon"><i class="fas fa-building"></i></div>
+                        <h3>Corporate Security</h3>
+                        <p>Office security, asset protection, risk assessment, and comprehensive corporate investigation services.</p>
+                        <ul style="text-align: left; margin: 12px 0; color: var(--gray-600); font-size: 0.9rem;">
+                            <li>✓ Asset Protection</li>
+                            <li>✓ Risk Assessment</li>
+                            <li>✓ Corporate Investigations</li>
+                        </ul>
+                        <a href="corporate-security.html" class="service-link">Learn More <i class="fas fa-arrow-right"></i></a>
+                    </div>
+
+                    <div class="service-card glass-card">
+                        <div class="service-icon"><i class="fas fa-dumbbell"></i></div>
+                        <h3>Fitness Coaching</h3>
+                        <p>Personal training, bodybuilding coaching, nutrition planning, and performance optimization for all fitness levels.</p>
+                        <ul style="text-align: left; margin: 12px 0; color: var(--gray-600); font-size: 0.9rem;">
+                            <li>✓ Personal Training</li>
+                            <li>✓ Nutrition Planning</li>
+                            <li>✓ Performance Optimization</li>
+                        </ul>
+                        <a href="hire-bodybuilders.html" class="service-link">Hire a Trainer <i class="fas fa-arrow-right"></i></a>
+                    </div>
+
+                    <div class="service-card glass-card">
+                        <div class="service-icon"><i class="fas fa-school"></i></div>
+                        <h3>Institutional Security</h3>
+                        <p>School security, hospital security, hotel security, and religious institution protection with specialized teams.</p>
+                        <ul style="text-align: left; margin: 12px 0; color: var(--gray-600); font-size: 0.9rem;">
+                            <li>✓ School Security</li>
+                            <li>✓ Hospital Security</li>
+                            <li>✓ Hotel Security</li>
+                        </ul>
+                        <a href="book-now.html" class="service-link">Book Now <i class="fas fa-arrow-right"></i></a>
+                    </div>
+
+                    <div class="service-card glass-card">
+                        <div class="service-icon"><i class="fas fa-clipboard-check"></i></div>
+                        <h3>Security Consultancy</h3>
+                        <p>Risk assessment, security audits, policy development, and crisis management planning for organizations.</p>
+                        <ul style="text-align: left; margin: 12px 0; color: var(--gray-600); font-size: 0.9rem;">
+                            <li>✓ Security Audits</li>
+                            <li>✓ Policy Development</li>
+                            <li>✓ Crisis Management</li>
+                        </ul>
+                        <a href="contact.html" class="service-link">Contact Us <i class="fas fa-arrow-right"></i></a>
+                    </div>
+
+                    <div class="service-card glass-card">
+                        <div class="service-icon"><i class="fas fa-people-arrows"></i></div>
+                        <h3>Crowd Control</h3>
+                        <p>Specialized teams for large gatherings, public events, and demonstrations with crowd management expertise.</p>
+                        <ul style="text-align: left; margin: 12px 0; color: var(--gray-600); font-size: 0.9rem;">
+                            <li>✓ Crowd Flow Management</li>
+                            <li>✓ Public Event Safety</li>
+                            <li>✓ Emergency Evacuation</li>
+                        </ul>
+                        <a href="events-security.html" class="service-link">Learn More <i class="fas fa-arrow-right"></i></a>
+                    </div>
+
+                    <div class="service-card glass-card">
+                        <div class="service-icon"><i class="fas fa-car"></i></div>
+                        <h3>Armed Escort Services</h3>
+                        <p>Secure transportation for valuable goods, high-risk individuals, and sensitive cargo with trained professionals.</p>
+                        <ul style="text-align: left; margin: 12px 0; color: var(--gray-600); font-size: 0.9rem;">
+                            <li>✓ Secure Transportation</li>
+                            <li>✓ High-Risk Escort</li>
+                            <li>✓ Valuable Cargo Protection</li>
+                        </ul>
+                        <a href="book-now.html" class="service-link">Book Now <i class="fas fa-arrow-right"></i></a>
+                    </div>
+
+                    <div class="service-card glass-card">
+                        <div class="service-icon"><i class="fas fa-heartbeat"></i></div>
+                        <h3>Emergency Response</h3>
+                        <p>Rapid intervention, first-aid trained professionals, and emergency medical response for critical situations.</p>
+                        <ul style="text-align: left; margin: 12px 0; color: var(--gray-600); font-size: 0.9rem;">
+                            <li>✓ First-Aid Response</li>
+                            <li>✓ Emergency Intervention</li>
+                            <li>✓ Medical Support</li>
+                        </ul>
+                        <a href="tel:+254999" class="service-link" style="color: #DC3545;">Call Emergency <i class="fas fa-phone"></i></a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Video Section -->
+        <section style="padding: 80px 0; background: var(--bg-light);">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-tag">See Our Work</span>
+                    <h2>Watch Our <span class="highlight">Services</span> in Action</h2>
+                    <p class="section-desc">Experience the professionalism and expertise of our security and fitness professionals.</p>
+                </div>
+                <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 30px;">
+                    <div class="video-placeholder">
+                        <video src="videos/security-training.mp4" muted></video>
+                        <button class="play-btn"><i class="fas fa-play"></i></button>
+                    </div>
+                    <div class="video-placeholder">
+                        <video src="videos/event-security.mp4" muted></video>
+                        <button class="play-btn"><i class="fas fa-play"></i></button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section style="padding: 60px 0; background: var(--primary); color: var(--white); text-align: center;">
+            <div class="container">
+                <h2 style="font-family: var(--font-secondary); font-weight: 800; font-size: 2rem;">Ready to Get <span class="highlight">Protected</span>?</h2>
+                <p style="max-width: 600px; margin: 20px auto; opacity: 0.9;">Contact us today for a free consultation and personalized security assessment.</p>
+                <div style="display: flex; gap: 16px; justify-content: center; flex-wrap: wrap; margin-top: 24px;">
+                    <a href="book-now.html" class="btn btn-primary">Book Now</a>
+                    <a href="contact.html" class="btn btn-outline">Contact Us</a>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer" aria-label="Site footer">
+        <div class="container footer-grid">
+            <div class="footer-col">
+                <div class="navbar-logo"><a href="index.html"><div class="logo-circle"><img src="images/hireguard.png" alt="HireGuard Logo" /></div><span class="logo-text">Hire<span class="logo-highlight">Guard</span></span></a></div>
+                <p>HireGuard is a trusted technology marketplace connecting clients with verified security professionals and certified fitness experts across Kenya and beyond.</p>
+                <div class="footer-socials">
+                    <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+                    <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                    <a href="#" aria-label="X"><i class="fab fa-x-twitter"></i></a>
+                    <a href="#" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+                    <a href="#" aria-label="YouTube"><i class="fab fa-youtube"></i></a>
+                    <a href="#" aria-label="TikTok"><i class="fab fa-tiktok"></i></a>
+                    <a href="#" aria-label="Threads"><i class="fab fa-threads"></i></a>
+                </div>
+            </div>
+            <div class="footer-col">
+                <h4>Quick Links</h4>
+                <ul><li><a href="index.html">Home</a></li><li><a href="about.html">About Us</a></li><li><a href="services.html">Services</a></li><li><a href="pricing.html">Pricing</a></li><li><a href="gallery.html">Gallery</a></li><li><a href="news.html">News</a></li><li><a href="faqs.html">FAQs</a></li><li><a href="contact.html">Contact</a></li></ul>
+            </div>
+            <div class="footer-col">
+                <h4>Security Services</h4>
+                <ul><li><a href="services.html#executive">Executive Protection</a></li><li><a href="events-security.html">Event Security</a></li><li><a href="corporate-security.html">Corporate Security</a></li><li><a href="hire-bodyguards.html">Bodyguard Hire</a></li><li><a href="hire-bodybuilders.html">Fitness Coaching</a></li><li><a href="services.html#consultancy">Security Consultancy</a></li><li><a href="services.html#institutional">Institutional Security</a></li><li><a href="services.html#crowd">Crowd Control</a></li></ul>
+            </div>
+            <div class="footer-col">
+                <h4>Contact Us</h4>
+                <ul class="footer-contact">
+                    <li><i class="fas fa-phone-alt"></i> <a href="tel:+254700123456">+254 700 123 456</a></li>
+                    <li><i class="fas fa-envelope"></i> <a href="mailto:info@hireguard.com">info@hireguard.com</a></li>
+                    <li><i class="fas fa-map-marker-alt"></i> Nairobi, Kenya</li>
+                    <li><i class="fas fa-clock"></i> Mon–Sun: 24/7</li>
+                    <li><i class="fas fa-shield-alt"></i> Emergency: <a href="tel:+254999">999</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <div class="container footer-bottom-inner">
+                <p>&copy; 2026 HireGuard. All rights reserved.</p>
+                <ul class="footer-legal"><li><a href="privacy.html">Privacy Policy</a></li><li><a href="terms.html">Terms of Service</a></li><li><a href="cookie-policy.html">Cookie Policy</a></li><li><a href="careers.html">Careers</a></li></ul>
+            </div>
+        </div>
+    </footer>
+
+    <a href="https://wa.me/254700123456?text=Hello%20HireGuard%2C%20I%20need%20assistance." class="fab-whatsapp" target="_blank" rel="noopener" aria-label="Chat on WhatsApp">
+        <i class="fab fa-whatsapp"></i>
+        <span class="fab-tooltip">Chat with us</span>
+    </a>
+    <button class="fab-scroll-top" id="scrollTopBtn" aria-label="Scroll to top"><i class="fas fa-chevron-up"></i></button>
+
+    <script src="script.js"></script>
+</body>
+</html>

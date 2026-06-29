@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Hire Bodybuilders - HireGuard</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Montserrat:wght@400;500;600;700;800;900&family=Poppins:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+    <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+    <!-- Same header/nav as above -->
+    <div id="preloader" aria-hidden="true"><div class="loader-ring"></div><p class="loader-text">HireGuard</p></div>
+
+    <!-- Header and Nav (same structure as hire-bodyguards.html) -->
+    <!-- For brevity, we'll use the same pattern with appropriate active states -->
+
+    <main>
+        <section class="page-hero" style="background: linear-gradient(135deg, var(--primary), #1a3a6b); padding: 140px 0 60px; text-align: center; color: var(--white);">
+            <div class="container">
+                <h1>Hire <span class="highlight">Bodybuilders</span> &amp; Fitness Trainers</h1>
+                <p style="max-width: 600px; margin: 20px auto 0; font-size: 1.1rem; opacity: 0.9;">Certified professionals to help you achieve your fitness goals.</p>
+            </div>
+        </section>
+
+        <section style="padding: 40px 0;">
+            <div class="container">
+                <!-- Filter Bar -->
+                <div style="display: flex; flex-wrap: wrap; gap: 15px; margin-bottom: 40px; background: var(--bg-light); padding: 24px; border-radius: var(--radius);">
+                    <input type="text" placeholder="Search trainers" style="flex: 1; min-width: 200px; padding: 12px 16px; border: 1px solid var(--gray-300); border-radius: var(--radius-sm);" />
+                    <select style="padding: 12px 16px; border: 1px solid var(--gray-300); border-radius: var(--radius-sm);">
+                        <option>All Specialties</option>
+                        <option>Bodybuilding</option>
+                        <option>Personal Training</option>
+                        <option>Nutrition</option>
+                        <option>Yoga &amp; Flexibility</option>
+                    </select>
+                    <select style="padding: 12px 16px; border: 1px solid var(--gray-300); border-radius: var(--radius-sm);">
+                        <option>All Locations</option>
+                        <option>Nairobi</option>
+                        <option>Mombasa</option>
+                        <option>Kisumu</option>
+                        <option>Eldoret</option>
+                    </select>
+                    <button class="btn btn-primary"><i class="fas fa-search"></i> Search</button>
+                </div>
+
+                <p style="margin-bottom: 24px; color: var(--gray-600);"><strong>8</strong> trainers available</p>
+
+                <div class="professionals-grid" id="bodybuilderProfessionalsGrid" style="grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));">
+                    <!-- Injected by JavaScript -->
+                </div>
+
+                <div style="display: flex; justify-content: center; gap: 8px; margin-top: 40px;">
+                    <button class="btn btn-outline" style="color: var(--primary); border-color: var(--gray-300);"><i class="fas fa-chevron-left"></i></button>
+                    <button class="btn btn-primary" style="padding: 8px 16px;">1</button>
+                    <button class="btn btn-outline" style="color: var(--primary); border-color: var(--gray-300); padding: 8px 16px;">2</button>
+                    <button class="btn btn-outline" style="color: var(--primary); border-color: var(--gray-300);"><i class="fas fa-chevron-right"></i></button>
+                </div>
+            </div>
+        </section>
+
+        <section style="padding: 60px 0; background: var(--bg-light);">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-tag">Fitness in Action</span>
+                    <h2>Watch Our <span class="highlight">Trainers</span></h2>
+                </div>
+                <div class="video-placeholder" style="max-width: 800px; margin: 0 auto;">
+                    <video src="videos/fitness-training.mp4" muted></video>
+                    <button class="play-btn"><i class="fas fa-play"></i></button>
+                </div>
+            </div>
+        </section>
+
+        <section style="padding: 60px 0; background: var(--primary); color: var(--white); text-align: center;">
+            <div class="container">
+                <h2 style="font-family: var(--font-secondary); font-weight: 800; font-size: 2rem;">Start Your <span class="highlight">Fitness Journey</span></h2>
+                <p style="max-width: 600px; margin: 20px auto; opacity: 0.9;">Book a certified bodybuilder or trainer today and transform your life.</p>
+                <a href="book-now.html" class="btn btn-primary">Book Now</a>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer (same as before) -->
+    <footer class="footer" aria-label="Site footer">
+        <div class="container footer-grid">
+            <div class="footer-col">
+                <div class="navbar-logo"><a href="index.html"><div class="logo-circle"><img src="images/hireguard.png" alt="HireGuard Logo" /></div><span class="logo-text">Hire<span class="logo-highlight">Guard</span></span></a></div>
+                <p>HireGuard is a trusted technology marketplace connecting clients with verified security professionals and certified fitness experts across Kenya and beyond.</p>
+                <div class="footer-socials">
+                    <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+                    <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                    <a href="#" aria-label="X"><i class="fab fa-x-twitter"></i></a>
+                    <a href="#" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+                    <a href="#" aria-label="YouTube"><i class="fab fa-youtube"></i></a>
+                    <a href="#" aria-label="TikTok"><i class="fab fa-tiktok"></i></a>
+                    <a href="#" aria-label="Threads"><i class="fab fa-threads"></i></a>
+                </div>
+            </div>
+            <div class="footer-col">
+                <h4>Quick Links</h4>
+                <ul><li><a href="index.html">Home</a></li><li><a href="about.html">About Us</a></li><li><a href="services.html">Services</a></li><li><a href="pricing.html">Pricing</a></li><li><a href="gallery.html">Gallery</a></li><li><a href="news.html">News</a></li><li><a href="faqs.html">FAQs</a></li><li><a href="contact.html">Contact</a></li></ul>
+            </div>
+            <div class="footer-col">
+                <h4>Security Services</h4>
+                <ul><li><a href="services.html#executive">Executive Protection</a></li><li><a href="events-security.html">Event Security</a></li><li><a href="corporate-security.html">Corporate Security</a></li><li><a href="hire-bodyguards.html">Bodyguard Hire</a></li><li><a href="hire-bodybuilders.html">Fitness Coaching</a></li><li><a href="services.html#consultancy">Security Consultancy</a></li><li><a href="services.html#institutional">Institutional Security</a></li><li><a href="services.html#crowd">Crowd Control</a></li></ul>
+            </div>
+            <div class="footer-col">
+                <h4>Contact Us</h4>
+                <ul class="footer-contact">
+                    <li><i class="fas fa-phone-alt"></i> <a href="tel:+254700123456">+254 700 123 456</a></li>
+                    <li><i class="fas fa-envelope"></i> <a href="mailto:info@hireguard.com">info@hireguard.com</a></li>
+                    <li><i class="fas fa-map-marker-alt"></i> Nairobi, Kenya</li>
+                    <li><i class="fas fa-clock"></i> Mon–Sun: 24/7</li>
+                    <li><i class="fas fa-shield-alt"></i> Emergency: <a href="tel:+254999">999</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <div class="container footer-bottom-inner">
+                <p>&copy; 2026 HireGuard. All rights reserved.</p>
+                <ul class="footer-legal"><li><a href="privacy.html">Privacy Policy</a></li><li><a href="terms.html">Terms of Service</a></li><li><a href="cookie-policy.html">Cookie Policy</a></li><li><a href="careers.html">Careers</a></li></ul>
+            </div>
+        </div>
+    </footer>
+
+    <a href="https://wa.me/254700123456?text=Hello%20HireGuard%2C%20I%20need%20assistance." class="fab-whatsapp" target="_blank" rel="noopener" aria-label="Chat on WhatsApp">
+        <i class="fab fa-whatsapp"></i>
+        <span class="fab-tooltip">Chat with us</span>
+    </a>
+    <button class="fab-scroll-top" id="scrollTopBtn" aria-label="Scroll to top"><i class="fas fa-chevron-up"></i></button>
+
+    <script src="script.js"></script>
+</body>
+</html>

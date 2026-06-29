@@ -1,0 +1,344 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Cookie Policy - HireGuard" />
+    <title>Cookie Policy - HireGuard</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Montserrat:wght@400;500;600;700;800;900&family=Poppins:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+    <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+    <!-- PRELOADER -->
+    <div id="preloader" aria-hidden="true">
+        <div class="loader-ring"></div>
+        <p class="loader-text">HireGuard</p>
+    </div>
+
+    <!-- TOP HEADER -->
+    <header class="top-header" aria-label="Top header bar">
+        <div class="container top-header-inner">
+            <div class="top-header-left">
+                <span><i class="fas fa-phone-alt"></i> <a href="tel:+254700123456">+254 700 123 456</a></span>
+                <span><i class="fas fa-envelope"></i> <a href="mailto:info@hireguard.com">info@hireguard.com</a></span>
+                <span class="emergency-badge"><i class="fas fa-shield-alt"></i> Emergency: <a href="tel:+254999">999</a></span>
+            </div>
+            <div class="top-header-right">
+                <div class="auth-dropdown">
+                    <button class="auth-dropdown-btn"><i class="fas fa-user-circle"></i> Account <i class="fas fa-chevron-down"></i></button>
+                    <div class="auth-dropdown-content">
+                        <a href="login.html"><i class="fas fa-sign-in-alt"></i> Login</a>
+                        <a href="register.html"><i class="fas fa-user-plus"></i> Register</a>
+                        <a href="book-now.html" class="book-now-link"><i class="fas fa-calendar-check"></i> Book Now</a>
+                    </div>
+                </div>
+                <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+                <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                <a href="#" aria-label="X"><i class="fab fa-x-twitter"></i></a>
+                <a href="#" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+                <a href="#" aria-label="YouTube"><i class="fab fa-youtube"></i></a>
+                <a href="#" aria-label="TikTok"><i class="fab fa-tiktok"></i></a>
+                <a href="#" aria-label="Threads"><i class="fab fa-threads"></i></a>
+            </div>
+        </div>
+    </header>
+
+    <!-- MAIN NAVIGATION -->
+    <nav class="navbar" aria-label="Main navigation">
+        <div class="container navbar-inner">
+            <div class="navbar-logo">
+                <a href="index.html">
+                    <div class="logo-circle"><img src="images/logo-icon.png" alt="HireGuard Logo" /></div>
+                    <span class="logo-text">Hire<span class="logo-highlight">Guard</span></span>
+                </a>
+            </div>
+            <ul class="nav-links" id="navLinks" role="menubar">
+                <li role="none"><a href="index.html" role="menuitem">Home</a></li>
+                <li role="none"><a href="about.html" role="menuitem">About Us</a></li>
+                <li role="none"><a href="services.html" role="menuitem">Services</a></li>
+                <li role="none"><a href="hire-bodyguards.html" role="menuitem">Hire Bodyguards</a></li>
+                <li role="none"><a href="hire-bodybuilders.html" role="menuitem">Hire Bodybuilders</a></li>
+                <li role="none"><a href="pricing.html" role="menuitem">Pricing</a></li>
+                <li role="none"><a href="events-security.html" role="menuitem">Events Security</a></li>
+                <li role="none"><a href="corporate-security.html" role="menuitem">Corporate Security</a></li>
+                <li role="none"><a href="gallery.html" role="menuitem">Gallery</a></li>
+                <li role="none"><a href="news.html" role="menuitem">News</a></li>
+                <li role="none"><a href="faqs.html" role="menuitem">FAQs</a></li>
+                <li role="none"><a href="contact.html" role="menuitem">Contact</a></li>
+                <li role="none"><a href="client-dashboard.html" role="menuitem">Dashboard</a></li>
+            </ul>
+            <button class="hamburger" id="hamburger" aria-label="Toggle navigation menu" aria-expanded="false">
+                <span class="hamburger-line"></span>
+                <span class="hamburger-line"></span>
+                <span class="hamburger-line"></span>
+            </button>
+        </div>
+    </nav>
+
+    <!-- MOBILE DRAWER -->
+    <div class="mobile-drawer-overlay" id="mobileDrawerOverlay" aria-hidden="true"></div>
+    <div class="mobile-drawer" id="mobileDrawer" role="dialog" aria-label="Mobile navigation">
+        <div class="mobile-drawer-header">
+            <div class="navbar-logo"><a href="index.html"><div class="logo-circle"><img src="images/hireguard.png" alt="HireGuard Logo" /></div><span class="logo-text">Hire<span class="logo-highlight">Guard</span></span></a></div>
+            <button class="mobile-drawer-close" id="mobileDrawerClose" aria-label="Close navigation"><i class="fas fa-times"></i></button>
+        </div>
+        <ul class="mobile-drawer-links" role="menubar">
+            <li role="none"><a href="index.html" role="menuitem">Home</a></li>
+            <li role="none"><a href="about.html" role="menuitem">About Us</a></li>
+            <li role="none"><a href="services.html" role="menuitem">Services</a></li>
+            <li role="none"><a href="hire-bodyguards.html" role="menuitem">Hire Bodyguards</a></li>
+            <li role="none"><a href="hire-bodybuilders.html" role="menuitem">Hire Bodybuilders</a></li>
+            <li role="none"><a href="pricing.html" role="menuitem">Pricing</a></li>
+            <li role="none"><a href="events-security.html" role="menuitem">Events Security</a></li>
+            <li role="none"><a href="corporate-security.html" role="menuitem">Corporate Security</a></li>
+            <li role="none"><a href="gallery.html" role="menuitem">Gallery</a></li>
+            <li role="none"><a href="news.html" role="menuitem">News</a></li>
+            <li role="none"><a href="faqs.html" role="menuitem">FAQs</a></li>
+            <li role="none"><a href="contact.html" role="menuitem">Contact</a></li>
+            <li role="none"><a href="client-dashboard.html" role="menuitem">Dashboard</a></li>
+            <li role="none" class="mobile-cta-group">
+                <a href="login.html" class="nav-btn nav-login"><i class="fas fa-sign-in-alt"></i> Login</a>
+                <a href="register.html" class="nav-btn nav-register"><i class="fas fa-user-plus"></i> Register</a>
+                <a href="book-now.html" class="nav-btn nav-book"><i class="fas fa-calendar-check"></i> Book Now</a>
+            </li>
+        </ul>
+        <div class="mobile-drawer-footer">
+            <p><i class="fas fa-phone-alt"></i> <a href="tel:+254700123456">+254 700 123 456</a></p>
+            <p><i class="fas fa-envelope"></i> <a href="mailto:info@hireguard.com">info@hireguard.com</a></p>
+            <div class="mobile-socials">
+                <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+                <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                <a href="#" aria-label="X"><i class="fab fa-x-twitter"></i></a>
+                <a href="#" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+            </div>
+        </div>
+    </div>
+
+    <!-- ========== PAGE CONTENT ========== -->
+    <main>
+        <!-- Page Hero -->
+        <section class="page-hero" style="background: linear-gradient(135deg, var(--primary), var(--primary-light));">
+            <div class="container">
+                <h1>Cookie <span class="highlight">Policy</span></h1>
+                <p style="max-width: 700px; margin: 20px auto 0; font-size: 1.1rem; opacity: 0.9;">Last updated: June 2026</p>
+            </div>
+        </section>
+
+        <!-- Cookie Content -->
+        <section class="legal-content" style="padding: 60px 0;">
+            <div class="container">
+                <div class="legal-wrapper glass-card" style="max-width: 900px; margin: 0 auto; padding: 50px;">
+                    
+                    <div class="legal-section">
+                        <h2>1. What Are Cookies?</h2>
+                        <p>Cookies are small text files that are placed on your device when you visit a website. They are widely used to make websites work more efficiently, enhance user experience, and provide valuable information to website owners.</p>
+                        <p>Cookies help us understand how you interact with our platform, remember your preferences, and deliver personalized content. They do not contain any personally identifiable information unless you have provided it directly to us.</p>
+                    </div>
+
+                    <div class="legal-section">
+                        <h2>2. Types of Cookies We Use</h2>
+                        <p>We use the following categories of cookies on the HireGuard platform:</p>
+                        
+                        <div style="margin: 16px 0; background: var(--bg-light); border-radius: var(--radius-sm); padding: 16px; border-left: 4px solid var(--gold);">
+                            <h3 style="font-size: 1.05rem; color: var(--primary); margin-bottom: 4px;">Essential Cookies</h3>
+                            <p style="font-size: 0.95rem; color: var(--gray-600);">These cookies are necessary for the platform to function properly. They enable core functionality such as security, network management, and accessibility. You cannot opt out of these cookies.</p>
+                            <ul style="margin-top: 8px;">
+                                <li>Session management</li>
+                                <li>Authentication and security</li>
+                                <li>Load balancing</li>
+                                <li>CSRF protection</li>
+                            </ul>
+                        </div>
+
+                        <div style="margin: 16px 0; background: var(--bg-light); border-radius: var(--radius-sm); padding: 16px; border-left: 4px solid var(--emerald);">
+                            <h3 style="font-size: 1.05rem; color: var(--primary); margin-bottom: 4px;">Preference Cookies</h3>
+                            <p style="font-size: 0.95rem; color: var(--gray-600);">These cookies remember your choices and preferences to provide a personalized experience.</p>
+                            <ul style="margin-top: 8px;">
+                                <li>Language preferences</li>
+                                <li>Location settings</li>
+                                <li>Display preferences</li>
+                                <li>Saved searches and filters</li>
+                            </ul>
+                        </div>
+
+                        <div style="margin: 16px 0; background: var(--bg-light); border-radius: var(--radius-sm); padding: 16px; border-left: 4px solid var(--info);">
+                            <h3 style="font-size: 1.05rem; color: var(--primary); margin-bottom: 4px;">Analytics Cookies</h3>
+                            <p style="font-size: 0.95rem; color: var(--gray-600);">These cookies help us understand how visitors interact with our platform by collecting and reporting information anonymously.</p>
+                            <ul style="margin-top: 8px;">
+                                <li>Page visit statistics</li>
+                                <li>User behavior analysis</li>
+                                <li>Conversion tracking</li>
+                                <li>Performance monitoring</li>
+                            </ul>
+                        </div>
+
+                        <div style="margin: 16px 0; background: var(--bg-light); border-radius: var(--radius-sm); padding: 16px; border-left: 4px solid var(--warning);">
+                            <h3 style="font-size: 1.05rem; color: var(--primary); margin-bottom: 4px;">Marketing Cookies</h3>
+                            <p style="font-size: 0.95rem; color: var(--gray-600);">These cookies track your online activity to deliver targeted advertising and measure the effectiveness of marketing campaigns.</p>
+                            <ul style="margin-top: 8px;">
+                                <li>Ad personalization</li>
+                                <li>Campaign effectiveness</li>
+                                <li>Retargeting</li>
+                                <li>Social media integration</li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <div class="legal-section">
+                        <h2>3. Third-Party Cookies</h2>
+                        <p>We may also allow third-party service providers to place cookies on your device for analytics, advertising, and other purposes. These third parties include:</p>
+                        <ul>
+                            <li><strong>Google Analytics:</strong> For website analytics and performance monitoring</li>
+                            <li><strong>Facebook Pixel:</strong> For social media advertising and tracking</li>
+                            <li><strong>Payment Processors:</strong> For secure payment processing</li>
+                            <li><strong>Social Media Platforms:</strong> For social sharing and integration</li>
+                        </ul>
+                        <p style="margin-top: 12px;">These third parties have their own privacy policies and may use cookies independently of HireGuard.</p>
+                    </div>
+
+                    <div class="legal-section">
+                        <h2>4. How to Manage Cookies</h2>
+                        <p>You can control and manage cookies in several ways:</p>
+                        <ul>
+                            <li><strong>Browser Settings:</strong> Most browsers allow you to block or delete cookies through their settings. You can configure your browser to refuse all cookies or to alert you when cookies are being sent.</li>
+                            <li><strong>Cookie Consent Tool:</strong> Our platform provides a cookie consent tool that allows you to choose which types of cookies you accept.</li>
+                            <li><strong>Opt-Out Tools:</strong> You can opt out of certain third-party cookies using tools like the Network Advertising Initiative (NAI) opt-out page.</li>
+                        </ul>
+                        <p style="margin-top: 12px;">Please note that blocking essential cookies may affect the functionality of the platform and limit your user experience.</p>
+                    </div>
+
+                    <div class="legal-section">
+                        <h2>5. How We Use Cookies</h2>
+                        <p>We use cookies for the following purposes:</p>
+                        <ul>
+                            <li><strong>Authentication:</strong> To verify your identity and keep you logged in</li>
+                            <li><strong>Security:</strong> To protect against fraud and unauthorized access</li>
+                            <li><strong>Preferences:</strong> To remember your settings and customization</li>
+                            <li><strong>Analytics:</strong> To understand how you use our platform and improve our services</li>
+                            <li><strong>Advertising:</strong> To deliver relevant ads and measure campaign performance</li>
+                            <li><strong>Performance:</strong> To ensure fast loading times and optimal functionality</li>
+                        </ul>
+                    </div>
+
+                    <div class="legal-section">
+                        <h2>6. Cookie Duration</h2>
+                        <p>Cookies can have different durations:</p>
+                        <ul>
+                            <li><strong>Session Cookies:</strong> These are temporary and are deleted when you close your browser</li>
+                            <li><strong>Persistent Cookies:</strong> These remain on your device for a set period or until you manually delete them</li>
+                        </ul>
+                        <p style="margin-top: 12px;">We use both session and persistent cookies to provide a seamless user experience.</p>
+                    </div>
+
+                    <div class="legal-section">
+                        <h2>7. Updates to This Policy</h2>
+                        <p>We may update this Cookie Policy periodically to reflect changes in technology, legal requirements, or our practices. We will notify you of any significant changes through our platform or via email.</p>
+                        <p>We encourage you to review this policy regularly to stay informed about how we use cookies.</p>
+                    </div>
+
+                    <div class="legal-section">
+                        <h2>8. Contact Us</h2>
+                        <p>If you have any questions about our Cookie Policy or how we use cookies, please contact us:</p>
+                        <ul>
+                            <li><i class="fas fa-envelope"></i> <a href="mailto:privacy@hireguard.com">privacy@hireguard.com</a></li>
+                            <li><i class="fas fa-phone-alt"></i> <a href="tel:+254700123456">+254 700 123 456</a></li>
+                            <li><i class="fas fa-map-marker-alt"></i> Nairobi, Kenya</li>
+                        </ul>
+                    </div>
+
+                    <!-- Cookie Preference Buttons -->
+                    <div style="margin-top: 40px; padding-top: 30px; border-top: 2px solid var(--gold); text-align: center;">
+                        <p style="color: var(--gray-600); margin-bottom: 16px;">Manage your cookie preferences:</p>
+                        <div style="display: flex; gap: 12px; justify-content: center; flex-wrap: wrap;">
+                            <button class="btn btn-primary" id="acceptAllCookies"><i class="fas fa-check"></i> Accept All</button>
+                            <button class="btn btn-outline" id="acceptEssentialOnly" style="color: var(--primary); border-color: var(--gray-300);"><i class="fas fa-shield-alt"></i> Essential Only</button>
+                            <button class="btn btn-outline" id="customizeCookies" style="color: var(--primary); border-color: var(--gray-300);"><i class="fas fa-sliders-h"></i> Customize</button>
+                        </div>
+                        <p style="font-size: 0.85rem; color: var(--gray-500); margin-top: 12px;">Your preferences will be saved for future visits.</p>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- FOOTER -->
+    <footer class="footer" aria-label="Site footer">
+        <div class="container footer-grid">
+            <div class="footer-col">
+                <div class="navbar-logo"><a href="index.html"><div class="logo-circle"><img src="images/hireguard.png" alt="HireGuard Logo" /></div><span class="logo-text">Hire<span class="logo-highlight">Guard</span></span></a></div>
+                <p>HireGuard is a trusted technology marketplace connecting clients with verified security professionals and certified fitness experts across Kenya and beyond.</p>
+                <div class="footer-socials">
+                    <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+                    <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                    <a href="#" aria-label="X"><i class="fab fa-x-twitter"></i></a>
+                    <a href="#" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+                    <a href="#" aria-label="YouTube"><i class="fab fa-youtube"></i></a>
+                    <a href="#" aria-label="TikTok"><i class="fab fa-tiktok"></i></a>
+                    <a href="#" aria-label="Threads"><i class="fab fa-threads"></i></a>
+                </div>
+            </div>
+            <div class="footer-col">
+                <h4>Quick Links</h4>
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="about.html">About Us</a></li>
+                    <li><a href="services.html">Services</a></li>
+                    <li><a href="pricing.html">Pricing</a></li>
+                    <li><a href="gallery.html">Gallery</a></li>
+                    <li><a href="news.html">News</a></li>
+                    <li><a href="faqs.html">FAQs</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h4>Security Services</h4>
+                <ul>
+                    <li><a href="services.html#executive">Executive Protection</a></li>
+                    <li><a href="events-security.html">Event Security</a></li>
+                    <li><a href="corporate-security.html">Corporate Security</a></li>
+                    <li><a href="hire-bodyguards.html">Bodyguard Hire</a></li>
+                    <li><a href="hire-bodybuilders.html">Fitness Coaching</a></li>
+                    <li><a href="services.html#consultancy">Security Consultancy</a></li>
+                    <li><a href="services.html#institutional">Institutional Security</a></li>
+                    <li><a href="services.html#crowd">Crowd Control</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h4>Contact Us</h4>
+                <ul class="footer-contact">
+                    <li><i class="fas fa-phone-alt"></i> <a href="tel:+254700123456">+254 700 123 456</a></li>
+                    <li><i class="fas fa-envelope"></i> <a href="mailto:info@hireguard.com">info@hireguard.com</a></li>
+                    <li><i class="fas fa-map-marker-alt"></i> Nairobi, Kenya</li>
+                    <li><i class="fas fa-clock"></i> Mon–Sun: 24/7</li>
+                    <li><i class="fas fa-shield-alt"></i> Emergency: <a href="tel:+254999">999</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <div class="container footer-bottom-inner">
+                <p>&copy; 2026 HireGuard. All rights reserved.</p>
+                <ul class="footer-legal">
+                    <li><a href="terms.html">Terms of Service</a></li>
+                    <li><a href="privacy.html">Privacy Policy</a></li>
+                    <li><a href="cookie-policy.html">Cookie Policy</a></li>
+                    <li><a href="careers.html">Careers</a></li>
+                </ul>
+            </div>
+        </div>
+    </footer>
+
+    <!-- FLOATING BUTTONS -->
+    <a href="https://wa.me/254700123456?text=Hello%20HireGuard%2C%20I%20need%20assistance." class="fab-whatsapp" target="_blank" rel="noopener" aria-label="Chat on WhatsApp">
+        <i class="fab fa-whatsapp"></i>
+        <span class="fab-tooltip">Chat with us</span>
+    </a>
+    <button class="fab-scroll-top" id="scrollTopBtn" aria-label="Scroll to top"><i class="fas fa-chevron-up"></i></button>
+
+    <script src="script.js"></script>
+</body>
+</html>

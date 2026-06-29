@@ -1,0 +1,475 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="HireGuard - Premium platform for hiring verified professional bodyguards, executive protection officers, event security, and certified fitness professionals." />
+    <title>HireGuard - Premium Security & Fitness Professionals</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Montserrat:wght@400;500;600;700;800;900&family=Poppins:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+    <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+    <!-- PRELOADER -->
+    <div id="preloader" aria-hidden="true">
+        <div class="loader-ring"></div>
+        <p class="loader-text">HireGuard</p>
+    </div>
+
+    <!-- TOP HEADER -->
+    <header class="top-header" aria-label="Top header bar">
+        <div class="container top-header-inner">
+            <div class="top-header-left">
+                <span><i class="fas fa-phone-alt"></i> <a href="tel:+254700123456">+254 700 123 456</a></span>
+                <span><i class="fas fa-envelope"></i> <a href="mailto:info@hireguard.com">info@hireguard.com</a></span>
+                <span class="emergency-badge"><i class="fas fa-shield-alt"></i> Emergency: <a href="tel:+254999">999</a></span>
+            </div>
+            <div class="top-header-right">
+                <div class="auth-dropdown">
+                    <button class="auth-dropdown-btn"><i class="fas fa-user-circle"></i> Account <i class="fas fa-chevron-down"></i></button>
+                    <div class="auth-dropdown-content">
+                        <a href="login.html"><i class="fas fa-sign-in-alt"></i> Login</a>
+                        <a href="register.html"><i class="fas fa-user-plus"></i> Register</a>
+                        <a href="book-now.html" class="book-now-link"><i class="fas fa-calendar-check"></i> Book Now</a>
+                    </div>
+                </div>
+                <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+                <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                <a href="#" aria-label="X"><i class="fab fa-x-twitter"></i></a>
+                <a href="#" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+                <a href="#" aria-label="YouTube"><i class="fab fa-youtube"></i></a>
+                <a href="#" aria-label="TikTok"><i class="fab fa-tiktok"></i></a>
+                <a href="#" aria-label="Threads"><i class="fab fa-threads"></i></a>
+            </div>
+        </div>
+    </header>
+
+    <!-- MAIN NAVIGATION -->
+    <nav class="navbar" aria-label="Main navigation">
+        <div class="container navbar-inner">
+            <div class="navbar-logo">
+                <a href="index.html">
+                    <div class="logo-circle"><img src="images/hireguard.png" alt="HireGuard Logo" /></div>
+                    <span class="logo-text">Hire<span class="logo-highlight">Guard</span></span>
+                </a>
+            </div>
+            <ul class="nav-links" id="navLinks" role="menubar">
+                <li role="none"><a href="index.html" role="menuitem" class="active">Home</a></li>
+                <li role="none"><a href="about.html" role="menuitem">About Us</a></li>
+                <li role="none"><a href="services.html" role="menuitem">Services</a></li>
+                <li role="none"><a href="hire-bodyguards.html" role="menuitem">Hire Bodyguards</a></li>
+                <li role="none"><a href="hire-bodybuilders.html" role="menuitem">Hire Bodybuilders</a></li>
+                <li role="none"><a href="pricing.html" role="menuitem">Pricing</a></li>
+                <li role="none"><a href="events-security.html" role="menuitem">Events Security</a></li>
+                <li role="none"><a href="corporate-security.html" role="menuitem">Corporate Security</a></li>
+                <li role="none"><a href="gallery.html" role="menuitem">Gallery</a></li>
+                <li role="none"><a href="news.html" role="menuitem">News</a></li>
+                <li role="none"><a href="faqs.html" role="menuitem">FAQs</a></li>
+                <li role="none"><a href="contact.html" role="menuitem">Contact</a></li>
+                <li role="none"><a href="client-dashboard.html" role="menuitem">Dashboard</a></li>
+            </ul>
+            <button class="hamburger" id="hamburger" aria-label="Toggle navigation menu" aria-expanded="false">
+                <span class="hamburger-line"></span>
+                <span class="hamburger-line"></span>
+                <span class="hamburger-line"></span>
+            </button>
+        </div>
+    </nav>
+
+    <!-- MOBILE DRAWER -->
+    <div class="mobile-drawer-overlay" id="mobileDrawerOverlay" aria-hidden="true"></div>
+    <div class="mobile-drawer" id="mobileDrawer" role="dialog" aria-label="Mobile navigation">
+        <div class="mobile-drawer-header">
+            <div class="navbar-logo"><a href="index.html"><div class="logo-circle"><img src="images/hireguard.png" alt="HireGuard Logo" /></div><span class="logo-text">Hire<span class="logo-highlight">Guard</span></span></a></div>
+            <button class="mobile-drawer-close" id="mobileDrawerClose" aria-label="Close navigation"><i class="fas fa-times"></i></button>
+        </div>
+        <ul class="mobile-drawer-links" role="menubar">
+            <li role="none"><a href="index.html" role="menuitem" class="active">Home</a></li>
+            <li role="none"><a href="about.html" role="menuitem">About Us</a></li>
+            <li role="none"><a href="services.html" role="menuitem">Services</a></li>
+            <li role="none"><a href="hire-bodyguards.html" role="menuitem">Hire Bodyguards</a></li>
+            <li role="none"><a href="hire-bodybuilders.html" role="menuitem">Hire Bodybuilders</a></li>
+            <li role="none"><a href="pricing.html" role="menuitem">Pricing</a></li>
+            <li role="none"><a href="events-security.html" role="menuitem">Events Security</a></li>
+            <li role="none"><a href="corporate-security.html" role="menuitem">Corporate Security</a></li>
+            <li role="none"><a href="gallery.html" role="menuitem">Gallery</a></li>
+            <li role="none"><a href="news.html" role="menuitem">News</a></li>
+            <li role="none"><a href="faqs.html" role="menuitem">FAQs</a></li>
+            <li role="none"><a href="contact.html" role="menuitem">Contact</a></li>
+            <li role="none"><a href="client-dashboard.html" role="menuitem">Dashboard</a></li>
+            <li role="none" class="mobile-cta-group">
+                <a href="login.html" class="nav-btn nav-login"><i class="fas fa-sign-in-alt"></i> Login</a>
+                <a href="register.html" class="nav-btn nav-register"><i class="fas fa-user-plus"></i> Register</a>
+                <a href="book-now.html" class="nav-btn nav-book"><i class="fas fa-calendar-check"></i> Book Now</a>
+            </li>
+        </ul>
+        <div class="mobile-drawer-footer">
+            <p><i class="fas fa-phone-alt"></i> <a href="tel:+254700123456">+254 700 123 456</a></p>
+            <p><i class="fas fa-envelope"></i> <a href="mailto:info@hireguard.com">info@hireguard.com</a></p>
+            <div class="mobile-socials">
+                <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+                <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                <a href="#" aria-label="X"><i class="fab fa-x-twitter"></i></a>
+                <a href="#" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+            </div>
+        </div>
+    </div>
+
+    <!-- ========== HERO SLIDESHOW ========== -->
+    <section class="hero" aria-label="Hero slideshow">
+        <div class="hero-slides" id="heroSlides">
+            <!-- 6 slides with images from images folder -->
+            <div class="hero-slide active" style="background-image: url('images/hireguardteam.png');" aria-label="Bodyguard protecting VIP">
+                <div class="hero-overlay-light"></div>
+                <div class="container hero-content">
+                    <h1 class="hero-title">Professional Protection. <span class="highlight">Anytime. Anywhere.</span></h1>
+                    <p class="hero-subtitle">HireGuard connects you with verified security professionals, executive protection officers, event security teams, and certified fitness experts through innovative technology.</p>
+                    <div class="hero-cta-group">
+                        <a href="hire-bodyguards.html" class="btn btn-primary btn-glow btn-pulse"><i class="fas fa-user-shield"></i> Hire a Bodyguard</a>
+                        <a href="events-security.html" class="btn btn-secondary"><i class="fas fa-calendar-check"></i> Book Event Security</a>
+                        <a href="register.html?type=professional" class="btn btn-outline"><i class="fas fa-briefcase"></i> Become a Professional</a>
+                    </div>
+                </div>
+            </div>
+            <div class="hero-slide" style="background-image: url('images/gym.jpg');" aria-label="Event security team">
+                <div class="hero-overlay-light"></div>
+                <div class="container hero-content">
+                    <h1 class="hero-title">Elite Event Security.<br />Seamless Execution.<br /><span class="highlight">Total Peace of Mind.</span></h1>
+                    <p class="hero-subtitle">From corporate conferences to weddings and concerts — our vetted professionals ensure every event runs safely and smoothly.</p>
+                    <div class="hero-cta-group">
+                        <a href="events-security.html" class="btn btn-primary btn-glow btn-pulse"><i class="fas fa-calendar-check"></i> Book Event Security</a>
+                        <a href="services.html" class="btn btn-secondary"><i class="fas fa-list"></i> Explore Services</a>
+                        <a href="contact.html" class="btn btn-outline"><i class="fas fa-headset"></i> Contact Us</a>
+                    </div>
+                </div>
+            </div>
+            <div class="hero-slide" style="background-image: url('images/body1.jpg');" aria-label="Corporate security">
+                <div class="hero-overlay-light"></div>
+                <div class="container hero-content">
+                    <h1 class="hero-title">Corporate Security.<br />Risk Mitigation.<br /><span class="highlight">Protect Your Assets.</span></h1>
+                    <p class="hero-subtitle">Comprehensive security solutions tailored for businesses, institutions, and high-profile individuals across Kenya and beyond.</p>
+                    <div class="hero-cta-group">
+                        <a href="corporate-security.html" class="btn btn-primary btn-glow btn-pulse"><i class="fas fa-building"></i> Corporate Security</a>
+                        <a href="hire-bodyguards.html" class="btn btn-secondary"><i class="fas fa-user-shield"></i> Hire a Bodyguard</a>
+                        <a href="pricing.html" class="btn btn-outline"><i class="fas fa-tag"></i> View Pricing</a>
+                    </div>
+                </div>
+            </div>
+            <div class="hero-slide" style="background-image: url('images/body2.jpg');" aria-label="Fitness professional">
+                <div class="hero-overlay-light"></div>
+                <div class="container hero-content">
+                    <h1 class="hero-title">Certified Fitness Experts.<br />Strength &amp; Performance.<br /><span class="highlight">Train with the Best.</span></h1>
+                    <p class="hero-subtitle">Connect with certified bodybuilders and personal trainers who deliver world-class fitness coaching and nutrition guidance.</p>
+                    <div class="hero-cta-group">
+                        <a href="hire-bodybuilders.html" class="btn btn-primary btn-glow btn-pulse"><i class="fas fa-dumbbell"></i> Hire a Bodybuilder</a>
+                        <a href="services.html" class="btn btn-secondary"><i class="fas fa-list"></i> All Services</a>
+                        <a href="register.html?type=professional" class="btn btn-outline"><i class="fas fa-briefcase"></i> Join as Trainer</a>
+                    </div>
+                </div>
+            </div>
+            <div class="hero-slide" style="background-image: url('images/prado.png');" aria-label="Executive protection">
+                <div class="hero-overlay-light"></div>
+                <div class="container hero-content">
+                    <h1 class="hero-title">Executive Protection.<br />Discreet &amp; Professional.<br /><span class="highlight">Your Safety Matters.</span></h1>
+                    <p class="hero-subtitle">Highly trained close protection officers for VIPs, celebrities, and high-net-worth individuals.</p>
+                    <div class="hero-cta-group">
+                        <a href="hire-bodyguards.html" class="btn btn-primary btn-glow btn-pulse"><i class="fas fa-user-shield"></i> Hire Protection</a>
+                        <a href="services.html" class="btn btn-secondary"><i class="fas fa-list"></i> Explore Services</a>
+                        <a href="contact.html" class="btn btn-outline"><i class="fas fa-headset"></i> Contact Us</a>
+                    </div>
+                </div>
+            </div>
+            <div class="hero-slide" style="background-image: url('images/event.png');" aria-label="Security training">
+                <div class="hero-overlay-light"></div>
+                <div class="container hero-content">
+                    <h1 class="hero-title">Professional Training.<br />Excellence in Security.<br /><span class="highlight">Certified &amp; Ready.</span></h1>
+                    <p class="hero-subtitle">Our professionals undergo rigorous training and continuous development to deliver world-class services.</p>
+                    <div class="hero-cta-group">
+                        <a href="register.html?type=professional" class="btn btn-primary btn-glow btn-pulse"><i class="fas fa-briefcase"></i> Join Our Team</a>
+                        <a href="about.html" class="btn btn-secondary"><i class="fas fa-info-circle"></i> Learn More</a>
+                        <a href="contact.html" class="btn btn-outline"><i class="fas fa-headset"></i> Contact Us</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <button class="hero-control hero-prev" id="heroPrev" aria-label="Previous slide"><i class="fas fa-chevron-left"></i></button>
+        <button class="hero-control hero-next" id="heroNext" aria-label="Next slide"><i class="fas fa-chevron-right"></i></button>
+        <div class="hero-indicators" id="heroIndicators" role="tablist" aria-label="Slide indicators">
+            <button class="hero-dot active" data-index="0" role="tab" aria-label="Slide 1"></button>
+            <button class="hero-dot" data-index="1" role="tab" aria-label="Slide 2"></button>
+            <button class="hero-dot" data-index="2" role="tab" aria-label="Slide 3"></button>
+            <button class="hero-dot" data-index="3" role="tab" aria-label="Slide 4"></button>
+            <button class="hero-dot" data-index="4" role="tab" aria-label="Slide 5"></button>
+            <button class="hero-dot" data-index="5" role="tab" aria-label="Slide 6"></button>
+        </div>
+    </section>
+
+    <!-- STATISTICS -->
+    <section class="stats" aria-label="Company statistics">
+        <div class="container stats-grid">
+            <div class="stat-item">
+                <div class="stat-icon"><i class="fas fa-user-shield"></i></div>
+                <div class="stat-number" data-target="1500">0</div>
+                <div class="stat-label">Verified Professionals</div>
+            </div>
+            <div class="stat-item">
+                <div class="stat-icon"><i class="fas fa-smile"></i></div>
+                <div class="stat-number" data-target="4200">0</div>
+                <div class="stat-label">Happy Clients</div>
+            </div>
+            <div class="stat-item">
+                <div class="stat-icon"><i class="fas fa-calendar-check"></i></div>
+                <div class="stat-number" data-target="8500">0</div>
+                <div class="stat-label">Bookings Completed</div>
+            </div>
+            <div class="stat-item">
+                <div class="stat-icon"><i class="fas fa-star"></i></div>
+                <div class="stat-number" data-target="4.9">0</div>
+                <div class="stat-label">Average Rating</div>
+            </div>
+        </div>
+    </section>
+
+    <!-- WHY CHOOSE -->
+    <section class="why-choose" aria-label="Why choose HireGuard">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">Why HireGuard</span>
+                <h2 class="section-title">The <span class="highlight">Trusted</span> Platform for Security &amp; Fitness Professionals</h2>
+                <p class="section-desc">We combine technology, rigorous vetting, and a commitment to excellence to deliver unmatched protection and fitness services.</p>
+            </div>
+            <div class="why-grid">
+                <div class="why-card glass-card"><div class="why-icon"><i class="fas fa-shield-alt"></i></div><h3>Verified Professionals</h3><p>Every security and fitness expert undergoes thorough background checks, certification validation, and skills assessment.</p></div>
+                <div class="why-card glass-card"><div class="why-icon"><i class="fas fa-bolt"></i></div><h3>Instant Booking</h3><p>Find, compare, and book trusted professionals in minutes with our intelligent matching algorithm.</p></div>
+                <div class="why-card glass-card"><div class="why-icon"><i class="fas fa-globe-africa"></i></div><h3>Nationwide Coverage</h3><p>Operating across all 47 counties in Kenya with plans for international expansion across Africa and beyond.</p></div>
+                <div class="why-card glass-card"><div class="why-icon"><i class="fas fa-lock"></i></div><h3>Secure &amp; Confidential</h3><p>Your data and communications are protected with enterprise-grade encryption and privacy protocols.</p></div>
+                <div class="why-card glass-card"><div class="why-icon"><i class="fas fa-headset"></i></div><h3>24/7 Support</h3><p>Our dedicated support team and emergency hotline are available around the clock for your peace of mind.</p></div>
+                <div class="why-card glass-card"><div class="why-icon"><i class="fas fa-certificate"></i></div><h3>Certified Excellence</h3><p>All professionals hold recognized certifications from leading security and fitness institutions.</p></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FEATURED SECURITY PROFESSIONALS -->
+    <section class="featured-professionals" aria-label="Featured security professionals">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">Top Professionals</span>
+                <h2 class="section-title">Featured <span class="highlight">Security Experts</span></h2>
+                <p class="section-desc">Meet some of our most trusted and highly-rated bodyguards and executive protection officers.</p>
+            </div>
+            <div class="professionals-grid" id="featuredSecurityGrid"></div>
+            <div class="section-cta"><a href="hire-bodyguards.html" class="btn btn-primary">View All Bodyguards <i class="fas fa-arrow-right"></i></a></div>
+        </div>
+    </section>
+
+    <!-- FEATURED BODYBUILDERS -->
+    <section class="featured-bodybuilders" aria-label="Featured bodybuilders and fitness trainers" style="background: var(--bg-light);">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">Fitness Experts</span>
+                <h2 class="section-title">Certified <span class="highlight">Bodybuilders</span> &amp; Trainers</h2>
+                <p class="section-desc">Achieve your fitness goals with world-class coaching from certified professionals.</p>
+            </div>
+            <div class="professionals-grid" id="featuredBodybuilderGrid"></div>
+            <div class="section-cta"><a href="hire-bodybuilders.html" class="btn btn-primary">View All Bodybuilders <i class="fas fa-arrow-right"></i></a></div>
+        </div>
+    </section>
+
+    <!-- SERVICES PREVIEW -->
+    <section class="services-preview" aria-label="Services preview">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">Our Services</span>
+                <h2 class="section-title">Comprehensive <span class="highlight">Security</span> Solutions</h2>
+                <p class="section-desc">From personal protection to corporate security — we have you covered.</p>
+            </div>
+            <div class="services-grid">
+                <div class="service-card glass-card"><div class="service-icon"><i class="fas fa-user-tie"></i></div><h3>Executive Protection</h3><p>VIP protection, close protection officers, and secure transportation for high-profile individuals.</p><a href="services.html#executive" class="service-link">Learn More <i class="fas fa-arrow-right"></i></a></div>
+                <div class="service-card glass-card"><div class="service-icon"><i class="fas fa-calendar-day"></i></div><h3>Event Security</h3><p>Wedding security, concert protection, conference security, and crowd control for any gathering.</p><a href="events-security.html" class="service-link">Learn More <i class="fas fa-arrow-right"></i></a></div>
+                <div class="service-card glass-card"><div class="service-icon"><i class="fas fa-building"></i></div><h3>Corporate Security</h3><p>Office security, asset protection, risk assessment, and corporate investigation services.</p><a href="corporate-security.html" class="service-link">Learn More <i class="fas fa-arrow-right"></i></a></div>
+                <div class="service-card glass-card"><div class="service-icon"><i class="fas fa-dumbbell"></i></div><h3>Fitness Coaching</h3><p>Personal training, bodybuilding coaching, nutrition planning, and performance optimization.</p><a href="hire-bodybuilders.html" class="service-link">Learn More <i class="fas fa-arrow-right"></i></a></div>
+                <div class="service-card glass-card"><div class="service-icon"><i class="fas fa-school"></i></div><h3>Institutional Security</h3><p>School security, hospital security, hotel security, and religious institution protection.</p><a href="services.html#institutional" class="service-link">Learn More <i class="fas fa-arrow-right"></i></a></div>
+                <div class="service-card glass-card"><div class="service-icon"><i class="fas fa-clipboard-check"></i></div><h3>Security Consultancy</h3><p>Risk assessment, security audits, policy development, and crisis management planning.</p><a href="services.html#consultancy" class="service-link">Learn More <i class="fas fa-arrow-right"></i></a></div>
+            </div>
+            <div class="section-cta"><a href="services.html" class="btn btn-secondary">View All Services <i class="fas fa-arrow-right"></i></a></div>
+        </div>
+    </section>
+
+    <!-- TESTIMONIALS -->
+    <section class="testimonials" aria-label="Customer testimonials" style="background: var(--bg-dark); color: var(--white);">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag" style="color: var(--gold);">Testimonials</span>
+                <h2 class="section-title" style="color: var(--white);">What Our <span class="highlight">Clients</span> Say</h2>
+                <p class="section-desc" style="color: var(--gray-300);">Real stories from clients who trusted HireGuard for their safety and fitness needs.</p>
+            </div>
+            <div class="testimonials-slider" id="testimonialsSlider">
+                <div class="testimonials-track" id="testimonialsTrack"></div>
+            </div>
+            <div class="testimonial-controls">
+                <button class="testimonial-btn" id="testimonialPrev" aria-label="Previous testimonial"><i class="fas fa-chevron-left"></i></button>
+                <button class="testimonial-btn" id="testimonialNext" aria-label="Next testimonial"><i class="fas fa-chevron-right"></i></button>
+            </div>
+        </div>
+    </section>
+
+    <!-- CERTIFICATIONS -->
+    <section class="certifications" aria-label="Certifications and partners">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">Accreditations</span>
+                <h2 class="section-title">Trusted &amp; <span class="highlight">Certified</span></h2>
+                <p class="section-desc">We are proud to be associated with leading security and fitness organizations worldwide.</p>
+            </div>
+            <div class="cert-grid">
+                <div class="cert-item glass-card"><img src="images/psia-logo.jpg" alt="PSIA Certified" /><span>PSIA Certified</span></div>
+                <div class="cert-item glass-card"><img src="images/asis-logo.jpg" alt="ASIS International" /><span>ASIS International</span></div>
+                <div class="cert-item glass-card"><img src="images/ifbb-logo.png" alt="IFBB Affiliated" /><span>IFBB Affiliated</span></div>
+                <div class="cert-item glass-card"><img src="images/iso-logo.png" alt="ISO 9001:2024" /><span>ISO 9001:2024</span></div>
+                <div class="cert-item glass-card"><img src="images/nsca-logo.png" alt="NSCA Certified" /><span>NSCA Certified</span></div>
+                <div class="cert-item glass-card"><img src="images/psa-logo.png" alt="Private Security Authority" /><span>Private Security Authority</span></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ PREVIEW -->
+    <section class="faq-preview" aria-label="Frequently asked questions" style="background: var(--bg-light);">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">FAQs</span>
+                <h2 class="section-title">Frequently Asked <span class="highlight">Questions</span></h2>
+                <p class="section-desc">Quick answers to the most common questions about our platform and services.</p>
+            </div>
+            <div class="faq-accordion" id="faqAccordion">
+                <div class="faq-item">
+                    <button class="faq-question" aria-expanded="false"><span>How do I verify a professional's credentials?</span><i class="fas fa-chevron-down"></i></button>
+                    <div class="faq-answer"><p>Every professional on HireGuard undergoes a rigorous verification process including background checks, certification validation, and skills assessment. You can view their verified badges, certifications, and ratings on their profile page.</p></div>
+                </div>
+                <div class="faq-item">
+                    <button class="faq-question" aria-expanded="false"><span>What areas do you cover?</span><i class="fas fa-chevron-down"></i></button>
+                    <div class="faq-answer"><p>We currently operate across all 47 counties in Kenya with plans for expansion into other East African countries. Our professionals are available in urban and rural areas.</p></div>
+                </div>
+                <div class="faq-item">
+                    <button class="faq-question" aria-expanded="false"><span>How much does it cost to hire a bodyguard?</span><i class="fas fa-chevron-down"></i></button>
+                    <div class="faq-answer"><p>Pricing varies based on the professional's experience, certifications, duration, and specific requirements. Use our interactive pricing calculator or visit the pricing page for detailed estimates.</p></div>
+                </div>
+                <div class="faq-item">
+                    <button class="faq-question" aria-expanded="false"><span>Can I book a professional for a single day?</span><i class="fas fa-chevron-down"></i></button>
+                    <div class="faq-answer"><p>Yes, you can book professionals for daily, weekly, or monthly assignments. We offer flexible booking options to suit your specific needs.</p></div>
+                </div>
+            </div>
+            <div class="section-cta"><a href="faqs.html" class="btn btn-outline">View All FAQs <i class="fas fa-arrow-right"></i></a></div>
+        </div>
+    </section>
+
+    <!-- NEWS PREVIEW -->
+    <section class="news-preview" aria-label="Latest news and insights">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">News &amp; Insights</span>
+                <h2 class="section-title">Latest <span class="highlight">Updates</span></h2>
+                <p class="section-desc">Stay informed with the latest security trends, company news, and fitness tips.</p>
+            </div>
+            <div class="news-grid" id="newsGrid"></div>
+            <div class="section-cta"><a href="news.html" class="btn btn-secondary">Read All News <i class="fas fa-arrow-right"></i></a></div>
+        </div>
+    </section>
+
+    <!-- APP PROMO -->
+    <section class="app-promo" aria-label="Mobile app promotion" style="background: var(--primary); color: var(--white);">
+        <div class="container app-promo-inner">
+            <div class="app-promo-text">
+                <span class="section-tag" style="color: var(--gold);">Coming Soon</span>
+                <h2>HireGuard <span class="highlight">Mobile App</span></h2>
+                <p>Book security professionals, track assignments, and manage your safety from anywhere. Available on iOS and Android.</p>
+                <div class="app-buttons">
+                    <a href="#" class="app-btn"><i class="fab fa-apple"></i> App Store</a>
+                    <a href="#" class="app-btn"><i class="fab fa-google-play"></i> Google Play</a>
+                </div>
+            </div>
+            <div class="app-promo-image">
+                <div class="app-phone-mockup"><img src="images/hire.png" alt="HireGuard App" /></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- NEWSLETTER -->
+    <section class="newsletter" aria-label="Newsletter subscription" style="background: var(--bg-dark);">
+        <div class="container newsletter-inner">
+            <div class="newsletter-content">
+                <h3>Subscribe to Our <span class="highlight">Newsletter</span></h3>
+                <p>Get the latest security tips, industry insights, and exclusive offers delivered to your inbox.</p>
+            </div>
+            <form class="newsletter-form" id="newsletterForm" novalidate>
+                <input type="email" id="newsletterEmail" placeholder="Enter your email address" required aria-label="Email address" />
+                <button type="submit" class="btn btn-primary">Subscribe <i class="fas fa-paper-plane"></i></button>
+            </form>
+            <p class="newsletter-note">We respect your privacy. Unsubscribe at any time.</p>
+        </div>
+    </section>
+
+    <!-- EMERGENCY BANNER -->
+    <section class="emergency-banner" aria-label="Emergency contact banner">
+        <div class="container emergency-inner">
+            <div class="emergency-icon"><i class="fas fa-exclamation-triangle"></i></div>
+            <div class="emergency-text"><strong>Emergency?</strong><span>Immediate assistance available 24/7. Call our emergency hotline.</span></div>
+            <a href="tel:+254999" class="btn btn-emergency"><i class="fas fa-phone"></i> +254 999</a>
+        </div>
+    </section>
+
+    <!-- ========== FOOTER ========== -->
+    <footer class="footer" aria-label="Site footer">
+        <div class="container footer-grid">
+            <div class="footer-col">
+                <div class="navbar-logo"><a href="index.html"><div class="logo-circle"><img src="images/hireguard.png" alt="HireGuard Logo" /></div><span class="logo-text">Hire<span class="logo-highlight">Guard</span></span></a></div>
+                <p>HireGuard is a trusted technology marketplace connecting clients with verified security professionals and certified fitness experts across Kenya and beyond.</p>
+                <div class="footer-socials">
+                    <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+                    <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                    <a href="#" aria-label="X"><i class="fab fa-x-twitter"></i></a>
+                    <a href="#" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+                    <a href="#" aria-label="YouTube"><i class="fab fa-youtube"></i></a>
+                    <a href="#" aria-label="TikTok"><i class="fab fa-tiktok"></i></a>
+                    <a href="#" aria-label="Threads"><i class="fab fa-threads"></i></a>
+                </div>
+            </div>
+            <div class="footer-col">
+                <h4>Quick Links</h4>
+                <ul><li><a href="index.html">Home</a></li><li><a href="about.html">About Us</a></li><li><a href="services.html">Services</a></li><li><a href="pricing.html">Pricing</a></li><li><a href="gallery.html">Gallery</a></li><li><a href="news.html">News</a></li><li><a href="faqs.html">FAQs</a></li><li><a href="contact.html">Contact</a></li></ul>
+            </div>
+            <div class="footer-col">
+                <h4>Security Services</h4>
+                <ul><li><a href="services.html#executive">Executive Protection</a></li><li><a href="events-security.html">Event Security</a></li><li><a href="corporate-security.html">Corporate Security</a></li><li><a href="hire-bodyguards.html">Bodyguard Hire</a></li><li><a href="hire-bodybuilders.html">Fitness Coaching</a></li><li><a href="services.html#consultancy">Security Consultancy</a></li><li><a href="services.html#institutional">Institutional Security</a></li><li><a href="services.html#crowd">Crowd Control</a></li></ul>
+            </div>
+            <div class="footer-col">
+                <h4>Contact Us</h4>
+                <ul class="footer-contact">
+                    <li><i class="fas fa-phone-alt"></i> <a href="tel:+254700123456">+254 700 123 456</a></li>
+                    <li><i class="fas fa-envelope"></i> <a href="mailto:info@hireguard.com">info@hireguard.com</a></li>
+                    <li><i class="fas fa-map-marker-alt"></i> Nairobi, Kenya</li>
+                    <li><i class="fas fa-clock"></i> Mon–Sun: 24/7</li>
+                    <li><i class="fas fa-shield-alt"></i> Emergency: <a href="tel:+254999">999</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <div class="container footer-bottom-inner">
+                <p>&copy; 2026 HireGuard. All rights reserved.</p>
+                <ul class="footer-legal"><li><a href="#">Privacy Policy</a></li><li><a href="#">Terms of Service</a></li><li><a href="#">Cookie Policy</a></li><li><a href="#">Careers</a></li></ul>
+            </div>
+        </div>
+    </footer>
+
+    <!-- FLOATING BUTTONS -->
+    <a href="https://wa.me/254700123456?text=Hello%20HireGuard%2C%20I%20need%20assistance." class="fab-whatsapp" target="_blank" rel="noopener" aria-label="Chat on WhatsApp">
+        <i class="fab fa-whatsapp"></i>
+        <span class="fab-tooltip">Chat with us</span>
+    </a>
+    <button class="fab-scroll-top" id="scrollTopBtn" aria-label="Scroll to top"><i class="fas fa-chevron-up"></i></button>
+
+    <script src="script.js"></script>
+</body>
+</html>

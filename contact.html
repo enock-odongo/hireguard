@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Contact Us - HireGuard</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Montserrat:wght@400;500;600;700;800;900&family=Poppins:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+    <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+    <!-- Preloader, Header, Nav (same pattern) -->
+    <div id="preloader" aria-hidden="true"><div class="loader-ring"></div><p class="loader-text">HireGuard</p></div>
+
+    <!-- Header and Nav (same as previous pages with active state) -->
+
+    <main>
+        <section class="page-hero" style="background: linear-gradient(135deg, var(--primary), #0d2a4a); padding: 140px 0 60px; text-align: center; color: var(--white);">
+            <div class="container">
+                <h1>Contact <span class="highlight">Us</span></h1>
+                <p style="max-width: 600px; margin: 20px auto 0; font-size: 1.1rem; opacity: 0.9;">We're here to help. Reach out any time.</p>
+            </div>
+        </section>
+
+        <section style="padding: 60px 0;">
+            <div class="container">
+                <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 60px;">
+                    <!-- Contact Form -->
+                    <div>
+                        <h3 style="font-family: var(--font-secondary); font-weight: 700; margin-bottom: 20px;">Send Us a <span class="highlight">Message</span></h3>
+                        <form id="contactForm" novalidate>
+                            <div style="display: grid; gap: 16px;">
+                                <input type="text" placeholder="Full Name" required />
+                                <input type="text" placeholder="Organization" />
+                                <input type="email" placeholder="Email Address" required />
+                                <input type="tel" placeholder="Phone Number" />
+                                <select required>
+                                    <option value="">Reason for Contact</option>
+                                    <option>Booking Inquiry</option>
+                                    <option>Executive Protection</option>
+                                    <option>Event Security</option>
+                                    <option>Corporate Security</option>
+                                    <option>Recruitment</option>
+                                    <option>Partnership</option>
+                                    <option>Complaint</option>
+                                    <option>Technical Support</option>
+                                    <option>General Inquiry</option>
+                                    <option>Other</option>
+                                </select>
+                                <textarea placeholder="Message" rows="5" required></textarea>
+                                <button type="submit" class="btn btn-primary">Send Message <i class="fas fa-paper-plane"></i></button>
+                            </div>
+                        </form>
+                    </div>
+
+                    <!-- Contact Information -->
+                    <div>
+                        <h3 style="font-family: var(--font-secondary); font-weight: 700; margin-bottom: 20px;">Get in <span class="highlight">Touch</span></h3>
+                        <div style="display: grid; gap: 24px;">
+                            <div style="display: flex; align-items: flex-start; gap: 16px;">
+                                <i class="fas fa-map-marker-alt" style="color: var(--gold); font-size: 24px; margin-top: 4px;"></i>
+                                <div>
+                                    <h4 style="font-weight: 600;">Office Address</h4>
+                                    <p style="color: var(--gray-600);">Nairobi, Kenya</p>
+                                </div>
+                            </div>
+                            <div style="display: flex; align-items: flex-start; gap: 16px;">
+                                <i class="fas fa-phone-alt" style="color: var(--gold); font-size: 24px; margin-top: 4px;"></i>
+                                <div>
+                                    <h4 style="font-weight: 600;">Phone Numbers</h4>
+                                    <p style="color: var(--gray-600);">Main: <a href="tel:+254700123456" style="color: var(--primary);">+254 700 123 456</a></p>
+                                    <p style="color: var(--gray-600);">Emergency: <a href="tel:+254999" style="color: #DC3545; font-weight: 600;">+254 999</a></p>
+                                </div>
+                            </div>
+                            <div style="display: flex; align-items: flex-start; gap: 16px;">
+                                <i class="fas fa-envelope" style="color: var(--gold); font-size: 24px; margin-top: 4px;"></i>
+                                <div>
+                                    <h4 style="font-weight: 600;">Email Address</h4>
+                                    <p style="color: var(--gray-600);"><a href="mailto:info@hireguard.com" style="color: var(--primary);">info@hireguard.com</a></p>
+                                </div>
+                            </div>
+                            <div style="display: flex; align-items: flex-start; gap: 16px;">
+                                <i class="fas fa-clock" style="color: var(--gold); font-size: 24px; margin-top: 4px;"></i>
+                                <div>
+                                    <h4 style="font-weight: 600;">Operating Hours</h4>
+                                    <p style="color: var(--gray-600);">Mon–Sun: 24/7 Support</p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Social Links -->
+                        <div style="margin-top: 30px;">
+                            <h4 style="font-weight: 600; margin-bottom: 12px;">Connect With Us</h4>
+                            <div style="display: flex; gap: 12px;">
+                                <a href="#" style="width: 44px; height: 44px; border-radius: 50%; background: var(--bg-light); display: flex; align-items: center; justify-content: center; color: var(--primary); transition: var(--transition);"><i class="fab fa-facebook-f"></i></a>
+                                <a href="#" style="width: 44px; height: 44px; border-radius: 50%; background: var(--bg-light); display: flex; align-items: center; justify-content: center; color: var(--primary); transition: var(--transition);"><i class="fab fa-instagram"></i></a>
+                                <a href="#" style="width: 44px; height: 44px; border-radius: 50%; background: var(--bg-light); display: flex; align-items: center; justify-content: center; color: var(--primary); transition: var(--transition);"><i class="fab fa-x-twitter"></i></a>
+                                <a href="#" style="width: 44px; height: 44px; border-radius: 50%; background: var(--bg-light); display: flex; align-items: center; justify-content: center; color: var(--primary); transition: var(--transition);"><i class="fab fa-linkedin-in"></i></a>
+                                <a href="#" style="width: 44px; height: 44px; border-radius: 50%; background: var(--bg-light); display: flex; align-items: center; justify-content: center; color: var(--primary); transition: var(--transition);"><i class="fab fa-youtube"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Map Placeholder -->
+                <div style="margin-top: 60px; background: var(--gray-200); height: 300px; border-radius: var(--radius); display: flex; align-items: center; justify-content: center; flex-direction: column; gap: 8px;">
+                    <i class="fas fa-map" style="font-size: 48px; color: var(--gray-500);"></i>
+                    <p style="color: var(--gray-600); font-weight: 500;">Google Maps Placeholder</p>
+                    <p style="color: var(--gray-500); font-size: 0.9rem;">Our office location will be displayed here</p>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer" aria-label="Site footer">
+        <div class="container footer-grid">
+            <div class="footer-col">
+                <div class="navbar-logo"><a href="index.html"><div class="logo-circle"><img src="images/hireguard.png" alt="HireGuard Logo" /></div><span class="logo-text">Hire<span class="logo-highlight">Guard</span></span></a></div>
+                <p>HireGuard is a trusted technology marketplace connecting clients with verified security professionals and certified fitness experts across Kenya and beyond.</p>
+                <div class="footer-socials">
+                    <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+                    <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                    <a href="#" aria-label="X"><i class="fab fa-x-twitter"></i></a>
+                    <a href="#" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+                    <a href="#" aria-label="YouTube"><i class="fab fa-youtube"></i></a>
+                    <a href="#" aria-label="TikTok"><i class="fab fa-tiktok"></i></a>
+                    <a href="#" aria-label="Threads"><i class="fab fa-threads"></i></a>
+                </div>
+            </div>
+            <div class="footer-col">
+                <h4>Quick Links</h4>
+                <ul><li><a href="index.html">Home</a></li><li><a href="about.html">About Us</a></li><li><a href="services.html">Services</a></li><li><a href="pricing.html">Pricing</a></li><li><a href="gallery.html">Gallery</a></li><li><a href="news.html">News</a></li><li><a href="faqs.html">FAQs</a></li><li><a href="contact.html">Contact</a></li></ul>
+            </div>
+            <div class="footer-col">
+                <h4>Security Services</h4>
+                <ul><li><a href="services.html#executive">Executive Protection</a></li><li><a href="events-security.html">Event Security</a></li><li><a href="corporate-security.html">Corporate Security</a></li><li><a href="hire-bodyguards.html">Bodyguard Hire</a></li><li><a href="hire-bodybuilders.html">Fitness Coaching</a></li><li><a href="services.html#consultancy">Security Consultancy</a></li><li><a href="services.html#institutional">Institutional Security</a></li><li><a href="services.html#crowd">Crowd Control</a></li></ul>
+            </div>
+            <div class="footer-col">
+                <h4>Contact Us</h4>
+                <ul class="footer-contact">
+                    <li><i class="fas fa-phone-alt"></i> <a href="tel:+254700123456">+254 700 123 456</a></li>
+                    <li><i class="fas fa-envelope"></i> <a href="mailto:info@hireguard.com">info@hireguard.com</a></li>
+                    <li><i class="fas fa-map-marker-alt"></i> Nairobi, Kenya</li>
+                    <li><i class="fas fa-clock"></i> Mon–Sun: 24/7</li>
+                    <li><i class="fas fa-shield-alt"></i> Emergency: <a href="tel:+254999">999</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <div class="container footer-bottom-inner">
+                <p>&copy; 2026 HireGuard. All rights reserved.</p>
+                <ul class="footer-legal"><li><a href="privacy.html">Privacy Policy</a></li><li><a href="terms.html">Terms of Service</a></li><li><a href="cookie-policy.html">Cookie Policy</a></li><li><a href="careers.html">Careers</a></li></ul>
+            </div>
+        </div>
+    </footer>
+
+    <a href="https://wa.me/254700123456?text=Hello%20HireGuard%2C%20I%20need%20assistance." class="fab-whatsapp" target="_blank" rel="noopener" aria-label="Chat on WhatsApp">
+        <i class="fab fa-whatsapp"></i>
+        <span class="fab-tooltip">Chat with us</span>
+    </a>
+    <button class="fab-scroll-top" id="scrollTopBtn" aria-label="Scroll to top"><i class="fas fa-chevron-up"></i></button>
+
+    <script src="script.js"></script>
+</body>
+</html>

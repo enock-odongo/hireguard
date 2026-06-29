@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Login - HireGuard</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Montserrat:wght@400;500;600;700;800;900&family=Poppins:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+    <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+    <!-- Preloader -->
+    <div id="preloader" aria-hidden="true"><div class="loader-ring"></div><p class="loader-text">HireGuard</p></div>
+
+    <!-- Header (simplified for auth pages) -->
+    <header class="top-header" aria-label="Top header bar">
+        <div class="container top-header-inner">
+            <div class="top-header-left">
+                <span><i class="fas fa-phone-alt"></i> <a href="tel:+254700123456">+254 700 123 456</a></span>
+                <span><i class="fas fa-envelope"></i> <a href="mailto:info@hireguard.com">info@hireguard.com</a></span>
+            </div>
+            <div class="top-header-right">
+                <a href="login.html" style="color: var(--gold); font-weight: 600;">Login</a>
+                <a href="register.html">Register</a>
+            </div>
+        </div>
+    </header>
+
+    <nav class="navbar" aria-label="Main navigation" style="background: rgba(10, 30, 61, 0.98);">
+        <div class="container navbar-inner">
+            <div class="navbar-logo">
+                <a href="index.html">
+                    <div class="logo-circle"><img src="images/hireguard.png" alt="HireGuard Logo" /></div>
+                    <span class="logo-text">Hire<span class="logo-highlight">Guard</span></span>
+                </a>
+            </div>
+            <ul class="nav-links" id="navLinks" role="menubar">
+                <li role="none"><a href="index.html" role="menuitem">Home</a></li>
+                <li role="none"><a href="about.html" role="menuitem">About Us</a></li>
+                <li role="none"><a href="services.html" role="menuitem">Services</a></li>
+                <li role="none"><a href="hire-bodyguards.html" role="menuitem">Hire Bodyguards</a></li>
+                <li role="none"><a href="hire-bodybuilders.html" role="menuitem">Hire Bodybuilders</a></li>
+                <li role="none"><a href="pricing.html" role="menuitem">Pricing</a></li>
+                <li role="none"><a href="events-security.html" role="menuitem">Events Security</a></li>
+                <li role="none"><a href="corporate-security.html" role="menuitem">Corporate Security</a></li>
+                <li role="none"><a href="gallery.html" role="menuitem">Gallery</a></li>
+                <li role="none"><a href="news.html" role="menuitem">News</a></li>
+                <li role="none"><a href="faqs.html" role="menuitem">FAQs</a></li>
+                <li role="none"><a href="contact.html" role="menuitem">Contact</a></li>
+                <li role="none"><a href="client-dashboard.html" role="menuitem">Dashboard</a></li>
+            </ul>
+            <button class="hamburger" id="hamburger" aria-label="Toggle navigation menu" aria-expanded="false">
+                <span class="hamburger-line"></span>
+                <span class="hamburger-line"></span>
+                <span class="hamburger-line"></span>
+            </button>
+        </div>
+    </nav>
+
+    <main style="padding: 120px 0 60px; min-height: 80vh; display: flex; align-items: center;">
+        <div class="container" style="max-width: 480px; margin: 0 auto;">
+            <div class="glass-card" style="padding: 40px;">
+                <div style="text-align: center; margin-bottom: 30px;">
+                    <h2 style="font-family: var(--font-secondary); font-weight: 800; color: var(--primary);">Welcome Back</h2>
+                    <p style="color: var(--gray-600);">Login to your HireGuard account</p>
+                </div>
+
+                <form id="loginForm" novalidate>
+                    <div style="display: grid; gap: 16px;">
+                        <div>
+                            <label style="display: block; font-weight: 600; margin-bottom: 4px;">Email Address</label>
+                            <input type="email" placeholder="Enter your email" required />
+                        </div>
+                        <div>
+                            <label style="display: block; font-weight: 600; margin-bottom: 4px;">Password</label>
+                            <div style="position: relative;">
+                                <input type="password" placeholder="Enter your password" required id="loginPassword" />
+                                <i class="fas fa-eye" style="position: absolute; right: 12px; top: 50%; transform: translateY(-50%); cursor: pointer; color: var(--gray-500);" id="toggleLoginPassword"></i>
+                            </div>
+                        </div>
+                        <div style="display: flex; justify-content: space-between; align-items: center; font-size: 0.9rem;">
+                            <label style="display: flex; align-items: center; gap: 6px; color: var(--gray-600);">
+                                <input type="checkbox" /> Remember me
+                            </label>
+                            <a href="forgot-password.html" style="color: var(--gold); font-weight: 500;">Forgot password?</a>
+                        </div>
+                        <button type="submit" class="btn btn-primary" style="width: 100%;">Login <i class="fas fa-arrow-right"></i></button>
+                    </div>
+                </form>
+
+                <div style="text-align: center; margin-top: 24px; padding-top: 24px; border-top: 1px solid var(--gray-200);">
+                    <p style="color: var(--gray-600);">Don't have an account? <a href="register.html" style="color: var(--gold); font-weight: 600;">Register here</a></p>
+                </div>
+
+                <div style="text-align: center; margin-top: 16px;">
+                    <p style="font-size: 0.85rem; color: var(--gray-500);">By logging in, you agree to our <a href="#" style="color: var(--gold);">Terms of Service</a> and <a href="#" style="color: var(--gold);">Privacy Policy</a></p>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer" aria-label="Site footer" style="margin-top: 0;">
+        <div class="container footer-grid">
+            <div class="footer-col">
+                <div class="navbar-logo"><a href="index.html"><div class="logo-circle"><img src="images/hireguard.png" alt="HireGuard Logo" /></div><span class="logo-text">Hire<span class="logo-highlight">Guard</span></span></a></div>
+                <p>HireGuard is a trusted technology marketplace connecting clients with verified security professionals and certified fitness experts across Kenya and beyond.</p>
+                <div class="footer-socials">
+                    <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+                    <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                    <a href="#" aria-label="X"><i class="fab fa-x-twitter"></i></a>
+                    <a href="#" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+                    <a href="#" aria-label="YouTube"><i class="fab fa-youtube"></i></a>
+                    <a href="#" aria-label="TikTok"><i class="fab fa-tiktok"></i></a>
+                    <a href="#" aria-label="Threads"><i class="fab fa-threads"></i></a>
+                </div>
+            </div>
+            <div class="footer-col">
+                <h4>Quick Links</h4>
+                <ul><li><a href="index.html">Home</a></li><li><a href="about.html">About Us</a></li><li><a href="services.html">Services</a></li><li><a href="pricing.html">Pricing</a></li><li><a href="gallery.html">Gallery</a></li><li><a href="news.html">News</a></li><li><a href="faqs.html">FAQs</a></li><li><a href="contact.html">Contact</a></li></ul>
+            </div>
+            <div class="footer-col">
+                <h4>Security Services</h4>
+                <ul><li><a href="services.html#executive">Executive Protection</a></li><li><a href="events-security.html">Event Security</a></li><li><a href="corporate-security.html">Corporate Security</a></li><li><a href="hire-bodyguards.html">Bodyguard Hire</a></li><li><a href="hire-bodybuilders.html">Fitness Coaching</a></li><li><a href="services.html#consultancy">Security Consultancy</a></li><li><a href="services.html#institutional">Institutional Security</a></li><li><a href="services.html#crowd">Crowd Control</a></li></ul>
+            </div>
+            <div class="footer-col">
+                <h4>Contact Us</h4>
+                <ul class="footer-contact">
+                    <li><i class="fas fa-phone-alt"></i> <a href="tel:+254700123456">+254 700 123 456</a></li>
+                    <li><i class="fas fa-envelope"></i> <a href="mailto:info@hireguard.com">info@hireguard.com</a></li>
+                    <li><i class="fas fa-map-marker-alt"></i> Nairobi, Kenya</li>
+                    <li><i class="fas fa-clock"></i> Mon–Sun: 24/7</li>
+                    <li><i class="fas fa-shield-alt"></i> Emergency: <a href="tel:+254999">999</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <div class="container footer-bottom-inner">
+                <p>&copy; 2026 HireGuard. All rights reserved.</p>
+                <ul class="footer-legal"><li><a href="privacy.html">Privacy Policy</a></li><li><a href="terms.html">Terms of Service</a></li><li><a href="cookie-policy.html">Cookie Policy</a></li><li><a href="careers.html">Careers</a></li></ul>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

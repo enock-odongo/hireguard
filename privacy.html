@@ -1,0 +1,341 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Privacy Policy - HireGuard" />
+    <title>Privacy Policy - HireGuard</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Montserrat:wght@400;500;600;700;800;900&family=Poppins:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+    <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+    <!-- PRELOADER -->
+    <div id="preloader" aria-hidden="true">
+        <div class="loader-ring"></div>
+        <p class="loader-text">HireGuard</p>
+    </div>
+
+    <!-- TOP HEADER -->
+    <header class="top-header" aria-label="Top header bar">
+        <div class="container top-header-inner">
+            <div class="top-header-left">
+                <span><i class="fas fa-phone-alt"></i> <a href="tel:+254700123456">+254 700 123 456</a></span>
+                <span><i class="fas fa-envelope"></i> <a href="mailto:info@hireguard.com">info@hireguard.com</a></span>
+                <span class="emergency-badge"><i class="fas fa-shield-alt"></i> Emergency: <a href="tel:+254999">999</a></span>
+            </div>
+            <div class="top-header-right">
+                <div class="auth-dropdown">
+                    <button class="auth-dropdown-btn"><i class="fas fa-user-circle"></i> Account <i class="fas fa-chevron-down"></i></button>
+                    <div class="auth-dropdown-content">
+                        <a href="login.html"><i class="fas fa-sign-in-alt"></i> Login</a>
+                        <a href="register.html"><i class="fas fa-user-plus"></i> Register</a>
+                        <a href="book-now.html" class="book-now-link"><i class="fas fa-calendar-check"></i> Book Now</a>
+                    </div>
+                </div>
+                <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+                <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                <a href="#" aria-label="X"><i class="fab fa-x-twitter"></i></a>
+                <a href="#" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+                <a href="#" aria-label="YouTube"><i class="fab fa-youtube"></i></a>
+                <a href="#" aria-label="TikTok"><i class="fab fa-tiktok"></i></a>
+                <a href="#" aria-label="Threads"><i class="fab fa-threads"></i></a>
+            </div>
+        </div>
+    </header>
+
+    <!-- MAIN NAVIGATION -->
+    <nav class="navbar" aria-label="Main navigation">
+        <div class="container navbar-inner">
+            <div class="navbar-logo">
+                <a href="index.html">
+                    <div class="logo-circle"><img src="images/hireguard.png" alt="HireGuard Logo" /></div>
+                    <span class="logo-text">Hire<span class="logo-highlight">Guard</span></span>
+                </a>
+            </div>
+            <ul class="nav-links" id="navLinks" role="menubar">
+                <li role="none"><a href="index.html" role="menuitem">Home</a></li>
+                <li role="none"><a href="about.html" role="menuitem">About Us</a></li>
+                <li role="none"><a href="services.html" role="menuitem">Services</a></li>
+                <li role="none"><a href="hire-bodyguards.html" role="menuitem">Hire Bodyguards</a></li>
+                <li role="none"><a href="hire-bodybuilders.html" role="menuitem">Hire Bodybuilders</a></li>
+                <li role="none"><a href="pricing.html" role="menuitem">Pricing</a></li>
+                <li role="none"><a href="events-security.html" role="menuitem">Events Security</a></li>
+                <li role="none"><a href="corporate-security.html" role="menuitem">Corporate Security</a></li>
+                <li role="none"><a href="gallery.html" role="menuitem">Gallery</a></li>
+                <li role="none"><a href="news.html" role="menuitem">News</a></li>
+                <li role="none"><a href="faqs.html" role="menuitem">FAQs</a></li>
+                <li role="none"><a href="contact.html" role="menuitem">Contact</a></li>
+                <li role="none"><a href="client-dashboard.html" role="menuitem">Dashboard</a></li>
+            </ul>
+            <button class="hamburger" id="hamburger" aria-label="Toggle navigation menu" aria-expanded="false">
+                <span class="hamburger-line"></span>
+                <span class="hamburger-line"></span>
+                <span class="hamburger-line"></span>
+            </button>
+        </div>
+    </nav>
+
+    <!-- MOBILE DRAWER -->
+    <div class="mobile-drawer-overlay" id="mobileDrawerOverlay" aria-hidden="true"></div>
+    <div class="mobile-drawer" id="mobileDrawer" role="dialog" aria-label="Mobile navigation">
+        <div class="mobile-drawer-header">
+            <div class="navbar-logo"><a href="index.html"><div class="logo-circle"><img src="images/hireguard.png" alt="HireGuard Logo" /></div><span class="logo-text">Hire<span class="logo-highlight">Guard</span></span></a></div>
+            <button class="mobile-drawer-close" id="mobileDrawerClose" aria-label="Close navigation"><i class="fas fa-times"></i></button>
+        </div>
+        <ul class="mobile-drawer-links" role="menubar">
+            <li role="none"><a href="index.html" role="menuitem">Home</a></li>
+            <li role="none"><a href="about.html" role="menuitem">About Us</a></li>
+            <li role="none"><a href="services.html" role="menuitem">Services</a></li>
+            <li role="none"><a href="hire-bodyguards.html" role="menuitem">Hire Bodyguards</a></li>
+            <li role="none"><a href="hire-bodybuilders.html" role="menuitem">Hire Bodybuilders</a></li>
+            <li role="none"><a href="pricing.html" role="menuitem">Pricing</a></li>
+            <li role="none"><a href="events-security.html" role="menuitem">Events Security</a></li>
+            <li role="none"><a href="corporate-security.html" role="menuitem">Corporate Security</a></li>
+            <li role="none"><a href="gallery.html" role="menuitem">Gallery</a></li>
+            <li role="none"><a href="news.html" role="menuitem">News</a></li>
+            <li role="none"><a href="faqs.html" role="menuitem">FAQs</a></li>
+            <li role="none"><a href="contact.html" role="menuitem">Contact</a></li>
+            <li role="none"><a href="client-dashboard.html" role="menuitem">Dashboard</a></li>
+            <li role="none" class="mobile-cta-group">
+                <a href="login.html" class="nav-btn nav-login"><i class="fas fa-sign-in-alt"></i> Login</a>
+                <a href="register.html" class="nav-btn nav-register"><i class="fas fa-user-plus"></i> Register</a>
+                <a href="book-now.html" class="nav-btn nav-book"><i class="fas fa-calendar-check"></i> Book Now</a>
+            </li>
+        </ul>
+        <div class="mobile-drawer-footer">
+            <p><i class="fas fa-phone-alt"></i> <a href="tel:+254700123456">+254 700 123 456</a></p>
+            <p><i class="fas fa-envelope"></i> <a href="mailto:info@hireguard.com">info@hireguard.com</a></p>
+            <div class="mobile-socials">
+                <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+                <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                <a href="#" aria-label="X"><i class="fab fa-x-twitter"></i></a>
+                <a href="#" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+            </div>
+        </div>
+    </div>
+
+    <!-- ========== PAGE CONTENT ========== -->
+    <main>
+        <!-- Page Hero -->
+        <section class="page-hero" style="background: linear-gradient(135deg, var(--primary), var(--primary-light));">
+            <div class="container">
+                <h1>Privacy <span class="highlight">Policy</span></h1>
+                <p style="max-width: 700px; margin: 20px auto 0; font-size: 1.1rem; opacity: 0.9;">Last updated: June 2026</p>
+            </div>
+        </section>
+
+        <!-- Privacy Content -->
+        <section class="legal-content" style="padding: 60px 0;">
+            <div class="container">
+                <div class="legal-wrapper glass-card" style="max-width: 900px; margin: 0 auto; padding: 50px;">
+                    
+                    <div class="legal-section">
+                        <h2>1. Introduction</h2>
+                        <p>HireGuard ("we," "our," or "us") is committed to protecting your privacy. This Privacy Policy explains how we collect, use, disclose, and safeguard your information when you use our platform. Please read this policy carefully to understand our practices regarding your personal data.</p>
+                    </div>
+
+                    <div class="legal-section">
+                        <h2>2. Information We Collect</h2>
+                        <p>We collect information that you provide directly to us, including:</p>
+                        <ul>
+                            <li><strong>Personal Identification:</strong> Full name, email address, phone number, national ID or passport number, date of birth</li>
+                            <li><strong>Professional Information:</strong> License numbers, certifications, years of experience, areas of specialization</li>
+                            <li><strong>Account Information:</strong> Username, password, profile settings</li>
+                            <li><strong>Booking Information:</strong> Service preferences, event details, location, dates, special requirements</li>
+                            <li><strong>Payment Information:</strong> Payment method details (processed securely through third-party gateways)</li>
+                            <li><strong>Communication:</strong> Messages, emails, and chat history with other users</li>
+                            <li><strong>Device and Usage:</strong> IP address, browser type, operating system, pages visited, time spent on the platform</li>
+                        </ul>
+                    </div>
+
+                    <div class="legal-section">
+                        <h2>3. How We Use Your Information</h2>
+                        <p>We use the information we collect for various purposes, including:</p>
+                        <ul>
+                            <li>Creating and managing your account</li>
+                            <li>Facilitating bookings and payments between clients and professionals</li>
+                            <li>Verifying professional credentials and maintaining platform integrity</li>
+                            <li>Communicating with you about bookings, updates, and promotional offers</li>
+                            <li>Improving and personalizing your experience on the platform</li>
+                            <li>Analyzing usage patterns to enhance our services</li>
+                            <li>Complying with legal obligations and enforcing our Terms of Service</li>
+                            <li>Preventing fraud and ensuring platform security</li>
+                        </ul>
+                    </div>
+
+                    <div class="legal-section">
+                        <h2>4. How We Share Your Information</h2>
+                        <p>We may share your information in the following circumstances:</p>
+                        <ul>
+                            <li><strong>With Professionals:</strong> Client information is shared with professionals to facilitate bookings and communication</li>
+                            <li><strong>With Clients:</strong> Professional information is shared with clients to enable informed hiring decisions</li>
+                            <li><strong>Service Providers:</strong> We share information with third-party vendors who assist with payment processing, analytics, customer support, and other services</li>
+                            <li><strong>Legal Compliance:</strong> We may disclose information when required by law or to protect the rights and safety of HireGuard and its users</li>
+                            <li><strong>Business Transfers:</strong> In the event of a merger, acquisition, or sale of assets, your information may be transferred</li>
+                        </ul>
+                        <p style="margin-top: 12px; font-style: italic;">We never sell your personal information to third parties.</p>
+                    </div>
+
+                    <div class="legal-section">
+                        <h2>5. Data Security</h2>
+                        <p>We implement a variety of security measures to protect your personal information, including:</p>
+                        <ul>
+                            <li>Encryption of data in transit and at rest</li>
+                            <li>Secure socket layer (SSL) technology for all transactions</li>
+                            <li>Regular security audits and vulnerability assessments</li>
+                            <li>Access controls and authentication protocols</li>
+                            <li>Staff training on data protection practices</li>
+                        </ul>
+                        <p>While we take reasonable steps to protect your data, no method of transmission over the internet is 100% secure. We cannot guarantee absolute security.</p>
+                    </div>
+
+                    <div class="legal-section">
+                        <h2>6. Your Rights and Choices</h2>
+                        <p>You have the following rights regarding your personal information:</p>
+                        <ul>
+                            <li><strong>Access:</strong> You can request a copy of the personal data we hold about you</li>
+                            <li><strong>Correction:</strong> You can update or correct your personal information through your account settings</li>
+                            <li><strong>Deletion:</strong> You can request deletion of your account and associated data</li>
+                            <li><strong>Opt-out:</strong> You can opt out of marketing communications at any time</li>
+                            <li><strong>Data Portability:</strong> You can request a copy of your data in a machine-readable format</li>
+                        </ul>
+                        <p>To exercise any of these rights, please contact us at <a href="mailto:privacy@hireguard.com">privacy@hireguard.com</a>.</p>
+                    </div>
+
+                    <div class="legal-section">
+                        <h2>7. Cookies and Tracking Technologies</h2>
+                        <p>We use cookies and similar tracking technologies to enhance your experience on our platform. Cookies help us remember your preferences, analyze site usage, and deliver personalized content.</p>
+                        <p>You can control cookie preferences through your browser settings. However, disabling cookies may affect the functionality of certain platform features.</p>
+                        <ul>
+                            <li><strong>Essential Cookies:</strong> Required for platform functionality</li>
+                            <li><strong>Analytics Cookies:</strong> Help us understand user behavior and improve our services</li>
+                            <li><strong>Preference Cookies:</strong> Remember your language and location settings</li>
+                            <li><strong>Marketing Cookies:</strong> Used to deliver relevant advertising</li>
+                        </ul>
+                    </div>
+
+                    <div class="legal-section">
+                        <h2>8. Data Retention</h2>
+                        <p>We retain your personal information for as long as necessary to provide our services and fulfill the purposes outlined in this policy. We may also retain data to comply with legal obligations, resolve disputes, and enforce our agreements.</p>
+                        <p>Generally, we retain account data for 5 years after account closure or inactivity, after which it is anonymized or deleted.</p>
+                    </div>
+
+                    <div class="legal-section">
+                        <h2>9. Children's Privacy</h2>
+                        <p>Our services are not directed to individuals under 18 years of age. We do not knowingly collect personal information from children. If we discover that we have collected data from a minor, we will delete it promptly.</p>
+                    </div>
+
+                    <div class="legal-section">
+                        <h2>10. International Data Transfers</h2>
+                        <p>HireGuard is based in Kenya. If you access our platform from outside Kenya, your information may be transferred to and processed in Kenya, where data protection laws may differ from those in your jurisdiction.</p>
+                    </div>
+
+                    <div class="legal-section">
+                        <h2>11. Changes to This Policy</h2>
+                        <p>We may update this Privacy Policy from time to time. Changes will be effective upon posting on this page. We encourage you to review this policy periodically to stay informed about our privacy practices.</p>
+                        <p>Significant changes will be communicated via email or platform notification.</p>
+                    </div>
+
+                    <div class="legal-section">
+                        <h2>12. Contact Information</h2>
+                        <p>If you have any questions, concerns, or requests regarding this Privacy Policy or our data practices, please contact our Data Protection Officer:</p>
+                        <ul>
+                            <li><i class="fas fa-envelope"></i> <a href="mailto:privacy@hireguard.com">privacy@hireguard.com</a></li>
+                            <li><i class="fas fa-phone-alt"></i> <a href="tel:+254700123456">+254 700 123 456</a></li>
+                            <li><i class="fas fa-map-marker-alt"></i> Nairobi, Kenya</li>
+                        </ul>
+                    </div>
+
+                    <div style="margin-top: 40px; padding-top: 30px; border-top: 2px solid var(--gold);">
+                        <p style="color: var(--gray-600); text-align: center;">Your privacy matters to us. We are committed to protecting your personal information and building a platform you can trust.</p>
+                        <div style="display: flex; gap: 16px; justify-content: center; margin-top: 16px; flex-wrap: wrap;">
+                            <a href="terms.html" class="btn btn-outline" style="color: var(--primary); border-color: var(--gray-300);"><i class="fas fa-file-contract"></i> Terms of Service</a>
+                            <a href="register.html" class="btn btn-primary"><i class="fas fa-user-plus"></i> Create Account</a>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- FOOTER -->
+    <footer class="footer" aria-label="Site footer">
+        <div class="container footer-grid">
+            <div class="footer-col">
+                <div class="navbar-logo"><a href="index.html"><div class="logo-circle"><img src="images/hireguard.png" alt="HireGuard Logo" /></div><span class="logo-text">Hire<span class="logo-highlight">Guard</span></span></a></div>
+                <p>HireGuard is a trusted technology marketplace connecting clients with verified security professionals and certified fitness experts across Kenya and beyond.</p>
+                <div class="footer-socials">
+                    <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+                    <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                    <a href="#" aria-label="X"><i class="fab fa-x-twitter"></i></a>
+                    <a href="#" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+                    <a href="#" aria-label="YouTube"><i class="fab fa-youtube"></i></a>
+                    <a href="#" aria-label="TikTok"><i class="fab fa-tiktok"></i></a>
+                    <a href="#" aria-label="Threads"><i class="fab fa-threads"></i></a>
+                </div>
+            </div>
+            <div class="footer-col">
+                <h4>Quick Links</h4>
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="about.html">About Us</a></li>
+                    <li><a href="services.html">Services</a></li>
+                    <li><a href="pricing.html">Pricing</a></li>
+                    <li><a href="gallery.html">Gallery</a></li>
+                    <li><a href="news.html">News</a></li>
+                    <li><a href="faqs.html">FAQs</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h4>Security Services</h4>
+                <ul>
+                    <li><a href="services.html#executive">Executive Protection</a></li>
+                    <li><a href="events-security.html">Event Security</a></li>
+                    <li><a href="corporate-security.html">Corporate Security</a></li>
+                    <li><a href="hire-bodyguards.html">Bodyguard Hire</a></li>
+                    <li><a href="hire-bodybuilders.html">Fitness Coaching</a></li>
+                    <li><a href="services.html#consultancy">Security Consultancy</a></li>
+                    <li><a href="services.html#institutional">Institutional Security</a></li>
+                    <li><a href="services.html#crowd">Crowd Control</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h4>Contact Us</h4>
+                <ul class="footer-contact">
+                    <li><i class="fas fa-phone-alt"></i> <a href="tel:+254700123456">+254 700 123 456</a></li>
+                    <li><i class="fas fa-envelope"></i> <a href="mailto:info@hireguard.com">info@hireguard.com</a></li>
+                    <li><i class="fas fa-map-marker-alt"></i> Nairobi, Kenya</li>
+                    <li><i class="fas fa-clock"></i> Mon–Sun: 24/7</li>
+                    <li><i class="fas fa-shield-alt"></i> Emergency: <a href="tel:+254999">999</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <div class="container footer-bottom-inner">
+                <p>&copy; 2026 HireGuard. All rights reserved.</p>
+                <ul class="footer-legal">
+                    <li><a href="terms.html">Terms of Service</a></li>
+                    <li><a href="privacy.html">Privacy Policy</a></li>
+                    <li><a href="cookie-policy.html">Cookie Policy</a></li>
+                    <li><a href="careers.html">Careers</a></li>
+                </ul>
+            </div>
+        </div>
+    </footer>
+
+    <!-- FLOATING BUTTONS -->
+    <a href="https://wa.me/254700123456?text=Hello%20HireGuard%2C%20I%20need%20assistance." class="fab-whatsapp" target="_blank" rel="noopener" aria-label="Chat on WhatsApp">
+        <i class="fab fa-whatsapp"></i>
+        <span class="fab-tooltip">Chat with us</span>
+    </a>
+    <button class="fab-scroll-top" id="scrollTopBtn" aria-label="Scroll to top"><i class="fas fa-chevron-up"></i></button>
+
+    <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,540 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Careers at HireGuard - Join our team of security and fitness professionals" />
+    <title>Careers - HireGuard</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Montserrat:wght@400;500;600;700;800;900&family=Poppins:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+    <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+    <!-- PRELOADER -->
+    <div id="preloader" aria-hidden="true">
+        <div class="loader-ring"></div>
+        <p class="loader-text">HireGuard</p>
+    </div>
+
+    <!-- TOP HEADER -->
+    <header class="top-header" aria-label="Top header bar">
+        <div class="container top-header-inner">
+            <div class="top-header-left">
+                <span><i class="fas fa-phone-alt"></i> <a href="tel:+254700123456">+254 700 123 456</a></span>
+                <span><i class="fas fa-envelope"></i> <a href="mailto:info@hireguard.com">info@hireguard.com</a></span>
+                <span class="emergency-badge"><i class="fas fa-shield-alt"></i> Emergency: <a href="tel:+254999">999</a></span>
+            </div>
+            <div class="top-header-right">
+                <div class="auth-dropdown">
+                    <button class="auth-dropdown-btn"><i class="fas fa-user-circle"></i> Account <i class="fas fa-chevron-down"></i></button>
+                    <div class="auth-dropdown-content">
+                        <a href="login.html"><i class="fas fa-sign-in-alt"></i> Login</a>
+                        <a href="register.html"><i class="fas fa-user-plus"></i> Register</a>
+                        <a href="book-now.html" class="book-now-link"><i class="fas fa-calendar-check"></i> Book Now</a>
+                    </div>
+                </div>
+                <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+                <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                <a href="#" aria-label="X"><i class="fab fa-x-twitter"></i></a>
+                <a href="#" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+                <a href="#" aria-label="YouTube"><i class="fab fa-youtube"></i></a>
+                <a href="#" aria-label="TikTok"><i class="fab fa-tiktok"></i></a>
+                <a href="#" aria-label="Threads"><i class="fab fa-threads"></i></a>
+            </div>
+        </div>
+    </header>
+
+    <!-- MAIN NAVIGATION -->
+    <nav class="navbar" aria-label="Main navigation">
+        <div class="container navbar-inner">
+            <div class="navbar-logo">
+                <a href="index.html">
+                    <div class="logo-circle"><img src="images/hireguard.png" alt="HireGuard Logo" /></div>
+                    <span class="logo-text">Hire<span class="logo-highlight">Guard</span></span>
+                </a>
+            </div>
+            <ul class="nav-links" id="navLinks" role="menubar">
+                <li role="none"><a href="index.html" role="menuitem">Home</a></li>
+                <li role="none"><a href="about.html" role="menuitem">About Us</a></li>
+                <li role="none"><a href="services.html" role="menuitem">Services</a></li>
+                <li role="none"><a href="hire-bodyguards.html" role="menuitem">Hire Bodyguards</a></li>
+                <li role="none"><a href="hire-bodybuilders.html" role="menuitem">Hire Bodybuilders</a></li>
+                <li role="none"><a href="pricing.html" role="menuitem">Pricing</a></li>
+                <li role="none"><a href="events-security.html" role="menuitem">Events Security</a></li>
+                <li role="none"><a href="corporate-security.html" role="menuitem">Corporate Security</a></li>
+                <li role="none"><a href="gallery.html" role="menuitem">Gallery</a></li>
+                <li role="none"><a href="news.html" role="menuitem">News</a></li>
+                <li role="none"><a href="faqs.html" role="menuitem">FAQs</a></li>
+                <li role="none"><a href="contact.html" role="menuitem">Contact</a></li>
+                <li role="none"><a href="client-dashboard.html" role="menuitem">Dashboard</a></li>
+            </ul>
+            <button class="hamburger" id="hamburger" aria-label="Toggle navigation menu" aria-expanded="false">
+                <span class="hamburger-line"></span>
+                <span class="hamburger-line"></span>
+                <span class="hamburger-line"></span>
+            </button>
+        </div>
+    </nav>
+
+    <!-- MOBILE DRAWER -->
+    <div class="mobile-drawer-overlay" id="mobileDrawerOverlay" aria-hidden="true"></div>
+    <div class="mobile-drawer" id="mobileDrawer" role="dialog" aria-label="Mobile navigation">
+        <div class="mobile-drawer-header">
+            <div class="navbar-logo"><a href="index.html"><div class="logo-circle"><img src="images/logo-icon.png" alt="HireGuard Logo" /></div><span class="logo-text">Hire<span class="logo-highlight">Guard</span></span></a></div>
+            <button class="mobile-drawer-close" id="mobileDrawerClose" aria-label="Close navigation"><i class="fas fa-times"></i></button>
+        </div>
+        <ul class="mobile-drawer-links" role="menubar">
+            <li role="none"><a href="index.html" role="menuitem">Home</a></li>
+            <li role="none"><a href="about.html" role="menuitem">About Us</a></li>
+            <li role="none"><a href="services.html" role="menuitem">Services</a></li>
+            <li role="none"><a href="hire-bodyguards.html" role="menuitem">Hire Bodyguards</a></li>
+            <li role="none"><a href="hire-bodybuilders.html" role="menuitem">Hire Bodybuilders</a></li>
+            <li role="none"><a href="pricing.html" role="menuitem">Pricing</a></li>
+            <li role="none"><a href="events-security.html" role="menuitem">Events Security</a></li>
+            <li role="none"><a href="corporate-security.html" role="menuitem">Corporate Security</a></li>
+            <li role="none"><a href="gallery.html" role="menuitem">Gallery</a></li>
+            <li role="none"><a href="news.html" role="menuitem">News</a></li>
+            <li role="none"><a href="faqs.html" role="menuitem">FAQs</a></li>
+            <li role="none"><a href="contact.html" role="menuitem">Contact</a></li>
+            <li role="none"><a href="client-dashboard.html" role="menuitem">Dashboard</a></li>
+            <li role="none" class="mobile-cta-group">
+                <a href="login.html" class="nav-btn nav-login"><i class="fas fa-sign-in-alt"></i> Login</a>
+                <a href="register.html" class="nav-btn nav-register"><i class="fas fa-user-plus"></i> Register</a>
+                <a href="book-now.html" class="nav-btn nav-book"><i class="fas fa-calendar-check"></i> Book Now</a>
+            </li>
+        </ul>
+        <div class="mobile-drawer-footer">
+            <p><i class="fas fa-phone-alt"></i> <a href="tel:+254700123456">+254 700 123 456</a></p>
+            <p><i class="fas fa-envelope"></i> <a href="mailto:info@hireguard.com">info@hireguard.com</a></p>
+            <div class="mobile-socials">
+                <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+                <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                <a href="#" aria-label="X"><i class="fab fa-x-twitter"></i></a>
+                <a href="#" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+            </div>
+        </div>
+    </div>
+
+    <!-- ========== PAGE CONTENT ========== -->
+    <main>
+
+        <!-- Page Hero -->
+        <section class="page-hero" style="background: linear-gradient(135deg, var(--primary), var(--primary-light));">
+            <div class="container">
+                <h1>Join Our <span class="highlight">Team</span></h1>
+                <p style="max-width: 700px; margin: 20px auto 0; font-size: 1.1rem; opacity: 0.9;">Build your career with Africa's leading security and fitness platform.</p>
+            </div>
+        </section>
+
+        <!-- Why Join Us -->
+        <section style="padding: 60px 0;">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-tag">Why HireGuard</span>
+                    <h2>Why Join <span class="highlight">Our Team</span></h2>
+                    <p class="section-desc">Be part of a dynamic, innovative company that's transforming the security and fitness industry in Africa.</p>
+                </div>
+
+                <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 30px;">
+                    <div class="glass-card" style="text-align: center;">
+                        <i class="fas fa-rocket" style="font-size: 48px; color: var(--gold);"></i>
+                        <h3 style="margin: 16px 0 8px;">Innovation</h3>
+                        <p style="color: var(--gray-600);">Work with cutting-edge technology and shape the future of security and fitness services.</p>
+                    </div>
+                    <div class="glass-card" style="text-align: center;">
+                        <i class="fas fa-users" style="font-size: 48px; color: var(--gold);"></i>
+                        <h3 style="margin: 16px 0 8px;">Community</h3>
+                        <p style="color: var(--gray-600);">Join a diverse team of passionate professionals dedicated to excellence.</p>
+                    </div>
+                    <div class="glass-card" style="text-align: center;">
+                        <i class="fas fa-chart-line" style="font-size: 48px; color: var(--gold);"></i>
+                        <h3 style="margin: 16px 0 8px;">Growth</h3>
+                        <p style="color: var(--gray-600);">Access continuous learning opportunities and clear career progression paths.</p>
+                    </div>
+                    <div class="glass-card" style="text-align: center;">
+                        <i class="fas fa-handshake" style="font-size: 48px; color: var(--gold);"></i>
+                        <h3 style="margin: 16px 0 8px;">Impact</h3>
+                        <p style="color: var(--gray-600);">Make a real difference in people's lives through safety and wellness services.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Open Positions -->
+        <section style="padding: 60px 0; background: var(--bg-light);">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-tag">Open Positions</span>
+                    <h2>Current <span class="highlight">Opportunities</span></h2>
+                    <p class="section-desc">Find your perfect role at HireGuard and take the next step in your career.</p>
+                </div>
+
+                <!-- Job Categories -->
+                <div style="display: flex; gap: 12px; flex-wrap: wrap; justify-content: center; margin-bottom: 30px;">
+                    <button class="btn btn-primary job-filter-btn" data-filter="all">All</button>
+                    <button class="btn btn-outline job-filter-btn" data-filter="security" style="color: var(--primary); border-color: var(--gray-300);">Security</button>
+                    <button class="btn btn-outline job-filter-btn" data-filter="fitness" style="color: var(--primary); border-color: var(--gray-300);">Fitness</button>
+                    <button class="btn btn-outline job-filter-btn" data-filter="corporate" style="color: var(--primary); border-color: var(--gray-300);">Corporate</button>
+                    <button class="btn btn-outline job-filter-btn" data-filter="technology" style="color: var(--primary); border-color: var(--gray-300);">Technology</button>
+                </div>
+
+                <!-- Job Listings -->
+                <div id="jobListings" style="display: grid; gap: 24px;">
+                    <!-- Job 1 - Executive Protection Officer -->
+                    <div class="job-card glass-card" data-category="security" style="display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; padding: 24px; gap: 16px;">
+                        <div style="flex: 1; min-width: 200px;">
+                            <div style="display: flex; align-items: center; gap: 12px; flex-wrap: wrap;">
+                                <h3 style="font-family: var(--font-secondary); font-weight: 700; color: var(--primary);">Executive Protection Officer</h3>
+                                <span style="background: var(--emerald); color: var(--white); padding: 2px 12px; border-radius: var(--radius-full); font-size: 0.75rem; font-weight: 600;">Full Time</span>
+                            </div>
+                            <p style="color: var(--gray-600); font-size: 0.9rem; margin-top: 4px;"><i class="fas fa-map-marker-alt"></i> Nairobi, Kenya</p>
+                            <p style="color: var(--gray-600); font-size: 0.9rem;"><i class="fas fa-briefcase"></i> 5+ years experience required</p>
+                            <p style="color: var(--gray-600); font-size: 0.85rem; margin-top: 8px;">Provide close protection for VIPs and high-net-worth individuals.</p>
+                        </div>
+                        <div style="display: flex; gap: 12px; flex-wrap: wrap;">
+                            <a href="#apply" class="btn btn-primary btn-sm">Apply Now</a>
+                            <button class="btn btn-outline-dark btn-sm job-detail-btn" data-job="1">View Details</button>
+                        </div>
+                    </div>
+
+                    <!-- Job 2 - Senior Bodyguard -->
+                    <div class="job-card glass-card" data-category="security" style="display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; padding: 24px; gap: 16px;">
+                        <div style="flex: 1; min-width: 200px;">
+                            <div style="display: flex; align-items: center; gap: 12px; flex-wrap: wrap;">
+                                <h3 style="font-family: var(--font-secondary); font-weight: 700; color: var(--primary);">Senior Bodyguard</h3>
+                                <span style="background: var(--gold); color: var(--primary); padding: 2px 12px; border-radius: var(--radius-full); font-size: 0.75rem; font-weight: 600;">Urgent</span>
+                            </div>
+                            <p style="color: var(--gray-600); font-size: 0.9rem; margin-top: 4px;"><i class="fas fa-map-marker-alt"></i> Mombasa, Kenya</p>
+                            <p style="color: var(--gray-600); font-size: 0.9rem;"><i class="fas fa-briefcase"></i> 7+ years experience required</p>
+                            <p style="color: var(--gray-600); font-size: 0.85rem; margin-top: 8px;">Lead security teams for high-profile events and personal protection.</p>
+                        </div>
+                        <div style="display: flex; gap: 12px; flex-wrap: wrap;">
+                            <a href="#apply" class="btn btn-primary btn-sm">Apply Now</a>
+                            <button class="btn btn-outline-dark btn-sm job-detail-btn" data-job="2">View Details</button>
+                        </div>
+                    </div>
+
+                    <!-- Job 3 - Fitness Trainer -->
+                    <div class="job-card glass-card" data-category="fitness" style="display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; padding: 24px; gap: 16px;">
+                        <div style="flex: 1; min-width: 200px;">
+                            <div style="display: flex; align-items: center; gap: 12px; flex-wrap: wrap;">
+                                <h3 style="font-family: var(--font-secondary); font-weight: 700; color: var(--primary);">Certified Fitness Trainer</h3>
+                                <span style="background: var(--info); color: var(--white); padding: 2px 12px; border-radius: var(--radius-full); font-size: 0.75rem; font-weight: 600;">Part Time</span>
+                            </div>
+                            <p style="color: var(--gray-600); font-size: 0.9rem; margin-top: 4px;"><i class="fas fa-map-marker-alt"></i> Nairobi, Kenya</p>
+                            <p style="color: var(--gray-600); font-size: 0.9rem;"><i class="fas fa-briefcase"></i> 3+ years experience required</p>
+                            <p style="color: var(--gray-600); font-size: 0.85rem; margin-top: 8px;">Deliver personalized fitness training and coaching to clients.</p>
+                        </div>
+                        <div style="display: flex; gap: 12px; flex-wrap: wrap;">
+                            <a href="#apply" class="btn btn-primary btn-sm">Apply Now</a>
+                            <button class="btn btn-outline-dark btn-sm job-detail-btn" data-job="3">View Details</button>
+                        </div>
+                    </div>
+
+                    <!-- Job 4 - Security Consultant -->
+                    <div class="job-card glass-card" data-category="security" style="display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; padding: 24px; gap: 16px;">
+                        <div style="flex: 1; min-width: 200px;">
+                            <div style="display: flex; align-items: center; gap: 12px; flex-wrap: wrap;">
+                                <h3 style="font-family: var(--font-secondary); font-weight: 700; color: var(--primary);">Security Consultant</h3>
+                                <span style="background: var(--emerald); color: var(--white); padding: 2px 12px; border-radius: var(--radius-full); font-size: 0.75rem; font-weight: 600;">Full Time</span>
+                            </div>
+                            <p style="color: var(--gray-600); font-size: 0.9rem; margin-top: 4px;"><i class="fas fa-map-marker-alt"></i> Kisumu, Kenya</p>
+                            <p style="color: var(--gray-600); font-size: 0.9rem;"><i class="fas fa-briefcase"></i> 8+ years experience required</p>
+                            <p style="color: var(--gray-600); font-size: 0.85rem; margin-top: 8px;">Provide security audits, risk assessments, and strategic consulting.</p>
+                        </div>
+                        <div style="display: flex; gap: 12px; flex-wrap: wrap;">
+                            <a href="#apply" class="btn btn-primary btn-sm">Apply Now</a>
+                            <button class="btn btn-outline-dark btn-sm job-detail-btn" data-job="4">View Details</button>
+                        </div>
+                    </div>
+
+                    <!-- Job 5 - Full Stack Developer -->
+                    <div class="job-card glass-card" data-category="technology" style="display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; padding: 24px; gap: 16px;">
+                        <div style="flex: 1; min-width: 200px;">
+                            <div style="display: flex; align-items: center; gap: 12px; flex-wrap: wrap;">
+                                <h3 style="font-family: var(--font-secondary); font-weight: 700; color: var(--primary);">Full Stack Developer</h3>
+                                <span style="background: var(--emerald); color: var(--white); padding: 2px 12px; border-radius: var(--radius-full); font-size: 0.75rem; font-weight: 600;">Full Time</span>
+                            </div>
+                            <p style="color: var(--gray-600); font-size: 0.9rem; margin-top: 4px;"><i class="fas fa-map-marker-alt"></i> Remote / Nairobi</p>
+                            <p style="color: var(--gray-600); font-size: 0.9rem;"><i class="fas fa-briefcase"></i> 4+ years experience required</p>
+                            <p style="color: var(--gray-600); font-size: 0.85rem; margin-top: 8px;">Build and maintain the HireGuard platform with modern technologies.</p>
+                        </div>
+                        <div style="display: flex; gap: 12px; flex-wrap: wrap;">
+                            <a href="#apply" class="btn btn-primary btn-sm">Apply Now</a>
+                            <button class="btn btn-outline-dark btn-sm job-detail-btn" data-job="5">View Details</button>
+                        </div>
+                    </div>
+
+                    <!-- Job 6 - Marketing Manager -->
+                    <div class="job-card glass-card" data-category="corporate" style="display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; padding: 24px; gap: 16px;">
+                        <div style="flex: 1; min-width: 200px;">
+                            <div style="display: flex; align-items: center; gap: 12px; flex-wrap: wrap;">
+                                <h3 style="font-family: var(--font-secondary); font-weight: 700; color: var(--primary);">Marketing Manager</h3>
+                                <span style="background: var(--emerald); color: var(--white); padding: 2px 12px; border-radius: var(--radius-full); font-size: 0.75rem; font-weight: 600;">Full Time</span>
+                            </div>
+                            <p style="color: var(--gray-600); font-size: 0.9rem; margin-top: 4px;"><i class="fas fa-map-marker-alt"></i> Nairobi, Kenya</p>
+                            <p style="color: var(--gray-600); font-size: 0.9rem;"><i class="fas fa-briefcase"></i> 5+ years experience required</p>
+                            <p style="color: var(--gray-600); font-size: 0.85rem; margin-top: 8px;">Lead marketing strategy and brand growth initiatives.</p>
+                        </div>
+                        <div style="display: flex; gap: 12px; flex-wrap: wrap;">
+                            <a href="#apply" class="btn btn-primary btn-sm">Apply Now</a>
+                            <button class="btn btn-outline-dark btn-sm job-detail-btn" data-job="6">View Details</button>
+                        </div>
+                    </div>
+
+                    <!-- Job 7 - Bodybuilding Coach -->
+                    <div class="job-card glass-card" data-category="fitness" style="display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; padding: 24px; gap: 16px;">
+                        <div style="flex: 1; min-width: 200px;">
+                            <div style="display: flex; align-items: center; gap: 12px; flex-wrap: wrap;">
+                                <h3 style="font-family: var(--font-secondary); font-weight: 700; color: var(--primary);">Bodybuilding Coach</h3>
+                                <span style="background: var(--warning); color: var(--primary); padding: 2px 12px; border-radius: var(--radius-full); font-size: 0.75rem; font-weight: 600;">Freelance</span>
+                            </div>
+                            <p style="color: var(--gray-600); font-size: 0.9rem; margin-top: 4px;"><i class="fas fa-map-marker-alt"></i> Various Locations</p>
+                            <p style="color: var(--gray-600); font-size: 0.9rem;"><i class="fas fa-briefcase"></i> 3+ years experience required</p>
+                            <p style="color: var(--gray-600); font-size: 0.85rem; margin-top: 8px;">Coach clients in bodybuilding, nutrition, and competition preparation.</p>
+                        </div>
+                        <div style="display: flex; gap: 12px; flex-wrap: wrap;">
+                            <a href="#apply" class="btn btn-primary btn-sm">Apply Now</a>
+                            <button class="btn btn-outline-dark btn-sm job-detail-btn" data-job="7">View Details</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Company Culture -->
+        <section style="padding: 60px 0;">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-tag">Our Culture</span>
+                    <h2>Life at <span class="highlight">HireGuard</span></h2>
+                    <p class="section-desc">We believe in creating an environment where our team can thrive, innovate, and grow together.</p>
+                </div>
+
+                <!-- Culture Images Grid -->
+                <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 24px;">
+                    <div class="glass-card" style="padding: 0; overflow: hidden;">
+                        <img src="images/culture-team.jpg" alt="Team Collaboration" style="width: 100%; height: 200px; object-fit: cover;" />
+                        <div style="padding: 20px;">
+                            <h4 style="font-family: var(--font-secondary); font-weight: 700; color: var(--primary);">Team Collaboration</h4>
+                            <p style="color: var(--gray-600); font-size: 0.95rem;">We work together across departments to deliver excellence.</p>
+                        </div>
+                    </div>
+                    <div class="glass-card" style="padding: 0; overflow: hidden;">
+                        <img src="images/culture-training.jpg" alt="Training & Development" style="width: 100%; height: 200px; object-fit: cover;" />
+                        <div style="padding: 20px;">
+                            <h4 style="font-family: var(--font-secondary); font-weight: 700; color: var(--primary);">Training &amp; Development</h4>
+                            <p style="color: var(--gray-600); font-size: 0.95rem;">Continuous learning is at the heart of our professional growth.</p>
+                        </div>
+                    </div>
+                    <div class="glass-card" style="padding: 0; overflow: hidden;">
+                        <img src="images/culture-events.jpg" alt="Team Events" style="width: 100%; height: 200px; object-fit: cover;" />
+                        <div style="padding: 20px;">
+                            <h4 style="font-family: var(--font-secondary); font-weight: 700; color: var(--primary);">Team Events</h4>
+                            <p style="color: var(--gray-600); font-size: 0.95rem;">We celebrate our wins and build strong bonds as a team.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Video Showcase -->
+        <section style="padding: 60px 0; background: var(--bg-light);">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-tag">Day in the Life</span>
+                    <h2>Experience <span class="highlight">HireGuard</span></h2>
+                    <p class="section-desc">Watch what it's like to be part of the HireGuard team.</p>
+                </div>
+                <div class="video-placeholder" style="max-width: 800px; margin: 0 auto;">
+                    <video src="videos/careers-life.mp4" muted></video>
+                    <button class="play-btn"><i class="fas fa-play"></i></button>
+                </div>
+            </div>
+        </section>
+
+        <!-- Benefits -->
+        <section style="padding: 60px 0;">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-tag">Benefits</span>
+                    <h2>What We <span class="highlight">Offer</span></h2>
+                    <p class="section-desc">We provide a comprehensive benefits package to support your well-being and career growth.</p>
+                </div>
+
+                <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 24px;">
+                    <div class="glass-card" style="text-align: center;">
+                        <i class="fas fa-heartbeat" style="font-size: 40px; color: var(--gold);"></i>
+                        <h4 style="margin: 12px 0 4px;">Health Insurance</h4>
+                        <p style="color: var(--gray-600); font-size: 0.9rem;">Comprehensive medical coverage for you and your family</p>
+                    </div>
+                    <div class="glass-card" style="text-align: center;">
+                        <i class="fas fa-clock" style="font-size: 40px; color: var(--gold);"></i>
+                        <h4 style="margin: 12px 0 4px;">Flexible Hours</h4>
+                        <p style="color: var(--gray-600); font-size: 0.9rem;">Work-life balance with flexible scheduling options</p>
+                    </div>
+                    <div class="glass-card" style="text-align: center;">
+                        <i class="fas fa-graduation-cap" style="font-size: 40px; color: var(--gold);"></i>
+                        <h4 style="margin: 12px 0 4px;">Professional Development</h4>
+                        <p style="color: var(--gray-600); font-size: 0.9rem;">Access to courses, certifications, and training programs</p>
+                    </div>
+                    <div class="glass-card" style="text-align: center;">
+                        <i class="fas fa-hand-holding-usd" style="font-size: 40px; color: var(--gold);"></i>
+                        <h4 style="margin: 12px 0 4px;">Competitive Compensation</h4>
+                        <p style="color: var(--gray-600); font-size: 0.9rem;">Attractive salary packages and performance bonuses</p>
+                    </div>
+                    <div class="glass-card" style="text-align: center;">
+                        <i class="fas fa-plane" style="font-size: 40px; color: var(--gold);"></i>
+                        <h4 style="margin: 12px 0 4px;">Travel Opportunities</h4>
+                        <p style="color: var(--gray-600); font-size: 0.9rem;">Work across Kenya and East Africa</p>
+                    </div>
+                    <div class="glass-card" style="text-align: center;">
+                        <i class="fas fa-users" style="font-size: 40px; color: var(--gold);"></i>
+                        <h4 style="margin: 12px 0 4px;">Team Culture</h4>
+                        <p style="color: var(--gray-600); font-size: 0.9rem;">Join a supportive, collaborative team environment</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Apply Form -->
+        <section id="apply" style="padding: 60px 0; background: var(--bg-dark); color: var(--white);">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-tag" style="color: var(--gold);">Apply Now</span>
+                    <h2 style="color: var(--white);">Submit Your <span class="highlight">Application</span></h2>
+                    <p style="color: var(--gray-300);">Ready to join the HireGuard team? Fill in the form below and we'll get back to you.</p>
+                </div>
+
+                <div style="max-width: 700px; margin: 0 auto;">
+                    <form id="careersApplication" novalidate style="display: grid; gap: 20px;">
+                        <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 16px;">
+                            <div>
+                                <label style="color: var(--gray-300); font-weight: 500;">Full Name <span style="color: var(--danger);">*</span></label>
+                                <input type="text" placeholder="Enter your full name" required style="background: rgba(255,255,255,0.05); color: var(--white); border-color: var(--gray-600);" />
+                            </div>
+                            <div>
+                                <label style="color: var(--gray-300); font-weight: 500;">Email Address <span style="color: var(--danger);">*</span></label>
+                                <input type="email" placeholder="Enter your email" required style="background: rgba(255,255,255,0.05); color: var(--white); border-color: var(--gray-600);" />
+                            </div>
+                        </div>
+                        <div>
+                            <label style="color: var(--gray-300); font-weight: 500;">Phone Number <span style="color: var(--danger);">*</span></label>
+                            <input type="tel" placeholder="Enter your phone number" required style="background: rgba(255,255,255,0.05); color: var(--white); border-color: var(--gray-600);" />
+                        </div>
+                        <div>
+                            <label style="color: var(--gray-300); font-weight: 500;">Position Applying For <span style="color: var(--danger);">*</span></label>
+                            <select required style="background: rgba(255,255,255,0.05); color: var(--white); border-color: var(--gray-600);">
+                                <option value="" style="color: var(--gray-800);">Select a position</option>
+                                <option value="executive-protection" style="color: var(--gray-800);">Executive Protection Officer</option>
+                                <option value="senior-bodyguard" style="color: var(--gray-800);">Senior Bodyguard</option>
+                                <option value="fitness-trainer" style="color: var(--gray-800);">Certified Fitness Trainer</option>
+                                <option value="security-consultant" style="color: var(--gray-800);">Security Consultant</option>
+                                <option value="developer" style="color: var(--gray-800);">Full Stack Developer</option>
+                                <option value="marketing-manager" style="color: var(--gray-800);">Marketing Manager</option>
+                                <option value="bodybuilding-coach" style="color: var(--gray-800);">Bodybuilding Coach</option>
+                            </select>
+                        </div>
+                        <div>
+                            <label style="color: var(--gray-300); font-weight: 500;">Cover Letter <span style="color: var(--danger);">*</span></label>
+                            <textarea placeholder="Tell us why you'd be a great fit for HireGuard" rows="4" required style="background: rgba(255,255,255,0.05); color: var(--white); border-color: var(--gray-600);"></textarea>
+                        </div>
+                        <div>
+                            <label style="color: var(--gray-300); font-weight: 500;">Resume / CV <span style="color: var(--danger);">*</span></label>
+                            <input type="file" accept=".pdf,.doc,.docx" required style="background: rgba(255,255,255,0.05); color: var(--white); border-color: var(--gray-600); padding: 10px;" />
+                        </div>
+                        <div>
+                            <label style="color: var(--gray-300); font-weight: 500;">Portfolio / Certifications</label>
+                            <input type="file" accept=".pdf,.doc,.docx,.jpg,.png" style="background: rgba(255,255,255,0.05); color: var(--white); border-color: var(--gray-600); padding: 10px;" />
+                        </div>
+                        <div>
+                            <label style="display: flex; align-items: center; gap: 10px; color: var(--gray-300);">
+                                <input type="checkbox" required /> I agree to the <a href="terms.html" style="color: var(--gold);">Terms of Service</a> and <a href="privacy.html" style="color: var(--gold);">Privacy Policy</a>
+                            </label>
+                        </div>
+                        <button type="submit" class="btn btn-primary" style="padding: 16px;">Submit Application <i class="fas fa-paper-plane"></i></button>
+                    </form>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- FOOTER -->
+    <footer class="footer" aria-label="Site footer">
+        <div class="container footer-grid">
+            <div class="footer-col">
+                <div class="navbar-logo"><a href="index.html"><div class="logo-circle"><img src="images/hireguard.png" alt="HireGuard Logo" /></div><span class="logo-text">Hire<span class="logo-highlight">Guard</span></span></a></div>
+                <p>HireGuard is a trusted technology marketplace connecting clients with verified security professionals and certified fitness experts across Kenya and beyond.</p>
+                <div class="footer-socials">
+                    <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+                    <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                    <a href="#" aria-label="X"><i class="fab fa-x-twitter"></i></a>
+                    <a href="#" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+                    <a href="#" aria-label="YouTube"><i class="fab fa-youtube"></i></a>
+                    <a href="#" aria-label="TikTok"><i class="fab fa-tiktok"></i></a>
+                    <a href="#" aria-label="Threads"><i class="fab fa-threads"></i></a>
+                </div>
+            </div>
+            <div class="footer-col">
+                <h4>Quick Links</h4>
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="about.html">About Us</a></li>
+                    <li><a href="services.html">Services</a></li>
+                    <li><a href="pricing.html">Pricing</a></li>
+                    <li><a href="gallery.html">Gallery</a></li>
+                    <li><a href="news.html">News</a></li>
+                    <li><a href="faqs.html">FAQs</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h4>Security Services</h4>
+                <ul>
+                    <li><a href="services.html#executive">Executive Protection</a></li>
+                    <li><a href="events-security.html">Event Security</a></li>
+                    <li><a href="corporate-security.html">Corporate Security</a></li>
+                    <li><a href="hire-bodyguards.html">Bodyguard Hire</a></li>
+                    <li><a href="hire-bodybuilders.html">Fitness Coaching</a></li>
+                    <li><a href="services.html#consultancy">Security Consultancy</a></li>
+                    <li><a href="services.html#institutional">Institutional Security</a></li>
+                    <li><a href="services.html#crowd">Crowd Control</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h4>Contact Us</h4>
+                <ul class="footer-contact">
+                    <li><i class="fas fa-phone-alt"></i> <a href="tel:+254700123456">+254 700 123 456</a></li>
+                    <li><i class="fas fa-envelope"></i> <a href="mailto:info@hireguard.com">info@hireguard.com</a></li>
+                    <li><i class="fas fa-map-marker-alt"></i> Nairobi, Kenya</li>
+                    <li><i class="fas fa-clock"></i> Mon–Sun: 24/7</li>
+                    <li><i class="fas fa-shield-alt"></i> Emergency: <a href="tel:+254999">999</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <div class="container footer-bottom-inner">
+                <p>&copy; 2026 HireGuard. All rights reserved.</p>
+                <ul class="footer-legal">
+                    <li><a href="terms.html">Terms of Service</a></li>
+                    <li><a href="privacy.html">Privacy Policy</a></li>
+                    <li><a href="cookie-policy.html">Cookie Policy</a></li>
+                    <li><a href="careers.html">Careers</a></li>
+                </ul>
+            </div>
+        </div>
+    </footer>
+
+    <!-- FLOATING BUTTONS -->
+    <a href="https://wa.me/254700123456?text=Hello%20HireGuard%2C%20I%20need%20assistance." class="fab-whatsapp" target="_blank" rel="noopener" aria-label="Chat on WhatsApp">
+        <i class="fab fa-whatsapp"></i>
+        <span class="fab-tooltip">Chat with us</span>
+    </a>
+    <button class="fab-scroll-top" id="scrollTopBtn" aria-label="Scroll to top"><i class="fas fa-chevron-up"></i></button>
+
+    <script src="script.js"></script>
+</body>
+</html>

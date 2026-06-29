@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Pricing - HireGuard</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Montserrat:wght@400;500;600;700;800;900&family=Poppins:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+    <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+    <!-- Preloader, Header, Nav (same pattern) -->
+    <div id="preloader" aria-hidden="true"><div class="loader-ring"></div><p class="loader-text">HireGuard</p></div>
+
+    <!-- Header and Nav (same as previous pages) -->
+
+    <main>
+        <section class="page-hero" style="background: linear-gradient(135deg, var(--primary), #0d2a4a); padding: 140px 0 60px; text-align: center; color: var(--white);">
+            <div class="container">
+                <h1>Transparent <span class="highlight">Pricing</span></h1>
+                <p style="max-width: 600px; margin: 20px auto 0; font-size: 1.1rem; opacity: 0.9;">Flexible plans tailored to your security and fitness needs.</p>
+            </div>
+        </section>
+
+        <section style="padding: 60px 0;">
+            <div class="container">
+                <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 30px;">
+                    <div class="glass-card" style="text-align: center; padding: 40px;">
+                        <h3>Hourly</h3>
+                        <p style="font-size: 2.5rem; font-weight: 800; color: var(--gold);">KES 1,500</p>
+                        <p>Per hour, minimum 4 hours.</p>
+                        <ul style="text-align: left; margin: 20px 0; color: var(--gray-600);">
+                            <li>✓ Flexible scheduling</li>
+                            <li>✓ Ideal for short-term needs</li>
+                            <li>✓ Professional certified guards</li>
+                        </ul>
+                        <a href="book-now.html" class="btn btn-primary" style="margin-top: 20px;">Book Now</a>
+                    </div>
+
+                    <div class="glass-card" style="text-align: center; padding: 40px; border: 2px solid var(--gold); position: relative;">
+                        <span style="position: absolute; top: -12px; left: 50%; transform: translateX(-50%); background: var(--gold); color: var(--primary); padding: 4px 20px; border-radius: 50px; font-weight: 600; font-size: 0.8rem;">Most Popular</span>
+                        <h3>Daily</h3>
+                        <p style="font-size: 2.5rem; font-weight: 800; color: var(--gold);">KES 12,000</p>
+                        <p>Per day (8-hour shift).</p>
+                        <ul style="text-align: left; margin: 20px 0; color: var(--gray-600);">
+                            <li>✓ Full-day protection</li>
+                            <li>✓ Ideal for events &amp; travel</li>
+                            <li>✓ Includes emergency response</li>
+                        </ul>
+                        <a href="book-now.html" class="btn btn-primary" style="margin-top: 20px;">Book Now</a>
+                    </div>
+
+                    <div class="glass-card" style="text-align: center; padding: 40px;">
+                        <h3>Weekly</h3>
+                        <p style="font-size: 2.5rem; font-weight: 800; color: var(--gold);">KES 70,000</p>
+                        <p>7 days of dedicated service.</p>
+                        <ul style="text-align: left; margin: 20px 0; color: var(--gray-600);">
+                            <li>✓ Continuous protection</li>
+                            <li>✓ Ideal for corporate needs</li>
+                            <li>✓ Priority support included</li>
+                        </ul>
+                        <a href="book-now.html" class="btn btn-primary" style="margin-top: 20px;">Book Now</a>
+                    </div>
+                </div>
+
+                <!-- Pricing Calculator -->
+                <div style="margin-top: 60px; background: var(--bg-light); padding: 40px; border-radius: var(--radius);">
+                    <h3 style="text-align: center; font-family: var(--font-secondary); font-weight: 700;">Pricing <span class="highlight">Calculator</span></h3>
+                    <p style="text-align: center; color: var(--gray-600); margin-bottom: 24px;">Get an instant estimate for your security needs.</p>
+                    <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 20px; max-width: 600px; margin: 0 auto;">
+                        <div>
+                            <label style="display: block; font-weight: 600; margin-bottom: 4px;">Personnel</label>
+                            <input type="number" value="2" min="1" id="calcPersonnel" />
+                        </div>
+                        <div>
+                            <label style="display: block; font-weight: 600; margin-bottom: 4px;">Days</label>
+                            <input type="number" value="1" min="1" id="calcDays" />
+                        </div>
+                        <div>
+                            <label style="display: block; font-weight: 600; margin-bottom: 4px;">Travel (km)</label>
+                            <input type="number" value="10" id="calcTravel" />
+                        </div>
+                        <div>
+                            <label style="display: block; font-weight: 600; margin-bottom: 4px;">Risk Level</label>
+                            <select id="calcRisk" style="width: 100%;">
+                                <option value="low">Low</option>
+                                <option value="medium" selected>Medium</option>
+                                <option value="high">High</option>
+                            </select>
+                        </div>
+                    </div>
+                    <div style="text-align: center; margin-top: 24px; font-size: 1.8rem; font-weight: 700;">
+                        Estimated Total: <span id="calcTotal" style="color: var(--gold);">KES 30,000</span>
+                    </div>
+                </div>
+
+                <!-- Additional Info -->
+                <div style="margin-top: 60px; display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 24px;">
+                    <div class="glass-card" style="text-align: center;">
+                        <i class="fas fa-credit-card" style="font-size: 40px; color: var(--gold);"></i>
+                        <h4>Flexible Payment</h4>
+                        <p style="font-size: 0.9rem; color: var(--gray-600);">Pay securely via M-Pesa, bank transfer, or credit card.</p>
+                    </div>
+                    <div class="glass-card" style="text-align: center;">
+                        <i class="fas fa-shield-alt" style="font-size: 40px; color: var(--gold);"></i>
+                        <h4>Insurance Covered</h4>
+                        <p style="font-size: 0.9rem; color: var(--gray-600);">All bookings include comprehensive liability insurance.</p>
+                    </div>
+                    <div class="glass-card" style="text-align: center;">
+                        <i class="fas fa-headset" style="font-size: 40px; color: var(--gold);"></i>
+                        <h4>24/7 Support</h4>
+                        <p style="font-size: 0.9rem; color: var(--gray-600);">Our support team is available around the clock.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section style="padding: 60px 0; background: var(--primary); color: var(--white); text-align: center;">
+            <div class="container">
+                <h2 style="font-family: var(--font-secondary); font-weight: 800; font-size: 2rem;">Need a Custom <span class="highlight">Quote</span>?</h2>
+                <p style="max-width: 600px; margin: 20px auto; opacity: 0.9;">Contact our team for personalized pricing based on your specific requirements.</p>
+                <a href="contact.html" class="btn btn-primary">Contact Us</a>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer" aria-label="Site footer">
+        <div class="container footer-grid">
+            <div class="footer-col">
+                <div class="navbar-logo"><a href="index.html"><div class="logo-circle"><img src="images/hireguard.png" alt="HireGuard Logo" /></div><span class="logo-text">Hire<span class="logo-highlight">Guard</span></span></a></div>
+                <p>HireGuard is a trusted technology marketplace connecting clients with verified security professionals and certified fitness experts across Kenya and beyond.</p>
+                <div class="footer-socials">
+                    <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+                    <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                    <a href="#" aria-label="X"><i class="fab fa-x-twitter"></i></a>
+                    <a href="#" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+                    <a href="#" aria-label="YouTube"><i class="fab fa-youtube"></i></a>
+                    <a href="#" aria-label="TikTok"><i class="fab fa-tiktok"></i></a>
+                    <a href="#" aria-label="Threads"><i class="fab fa-threads"></i></a>
+                </div>
+            </div>
+            <div class="footer-col">
+                <h4>Quick Links</h4>
+                <ul><li><a href="index.html">Home</a></li><li><a href="about.html">About Us</a></li><li><a href="services.html">Services</a></li><li><a href="pricing.html">Pricing</a></li><li><a href="gallery.html">Gallery</a></li><li><a href="news.html">News</a></li><li><a href="faqs.html">FAQs</a></li><li><a href="contact.html">Contact</a></li></ul>
+            </div>
+            <div class="footer-col">
+                <h4>Security Services</h4>
+                <ul><li><a href="services.html#executive">Executive Protection</a></li><li><a href="events-security.html">Event Security</a></li><li><a href="corporate-security.html">Corporate Security</a></li><li><a href="hire-bodyguards.html">Bodyguard Hire</a></li><li><a href="hire-bodybuilders.html">Fitness Coaching</a></li><li><a href="services.html#consultancy">Security Consultancy</a></li><li><a href="services.html#institutional">Institutional Security</a></li><li><a href="services.html#crowd">Crowd Control</a></li></ul>
+            </div>
+            <div class="footer-col">
+                <h4>Contact Us</h4>
+                <ul class="footer-contact">
+                    <li><i class="fas fa-phone-alt"></i> <a href="tel:+254700123456">+254 700 123 456</a></li>
+                    <li><i class="fas fa-envelope"></i> <a href="mailto:info@hireguard.com">info@hireguard.com</a></li>
+                    <li><i class="fas fa-map-marker-alt"></i> Nairobi, Kenya</li>
+                    <li><i class="fas fa-clock"></i> Mon–Sun: 24/7</li>
+                    <li><i class="fas fa-shield-alt"></i> Emergency: <a href="tel:+254999">999</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <div class="container footer-bottom-inner">
+                <p>&copy; 2026 HireGuard. All rights reserved.</p>
+                <ul class="footer-legal"><li><a href="privacy.html">Privacy Policy</a></li><li><a href="terms.html">Terms of Service</a></li><li><a href="cookie-policy.html">Cookie Policy</a></li><li><a href="careers.html">Careers</a></li></ul>
+            </div>
+        </div>
+    </footer>
+
+    <a href="https://wa.me/254700123456?text=Hello%20HireGuard%2C%20I%20need%20assistance." class="fab-whatsapp" target="_blank" rel="noopener" aria-label="Chat on WhatsApp">
+        <i class="fab fa-whatsapp"></i>
+        <span class="fab-tooltip">Chat with us</span>
+    </a>
+    <button class="fab-scroll-top" id="scrollTopBtn" aria-label="Scroll to top"><i class="fas fa-chevron-up"></i></button>
+
+    <script src="script.js"></script>
+</body>
+</html>
